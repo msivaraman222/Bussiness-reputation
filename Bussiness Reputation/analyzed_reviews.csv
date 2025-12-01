@@ -1,0 +1,1162 @@
+rating,date,Review,year_month,week,sentiment,topics,hour
+3,2025-10-16 07:53:23+00:00,"Familiar branding decor and system. But food is underwhelming.
+Mcspicy burger - so dark and dry that you can see the texture.
+Surprise burger - ok, fresh onions
+Pizza pie is ok, nice flavour, crush can be more fluffy
+Mcchicken - dark and over fried",2025-10,42,POSITIVE,"['FOOD_QUALITY', 'AMBIENCE']",7
+1,2025-09-23 05:30:15+00:00,"Hi friends
+With great curiosity we entered into McDonald's.
+Atmosphere is good.
+We order combo.
+Fried chicken is too salty and spicy.
+Burger ok.
+It's not value for money .
+I won't recommend this place.",2025-09,39,NEUTRAL,"['FOOD_QUALITY', 'PRICING', 'AMBIENCE', 'INFRASTRUCTURE']",5
+4,2025-06-28 14:27:28+00:00,It’s located in the service road and parking is a bit difficult in peak hours. Food menu is as usual. But the space is huge. Two floors of nice ambiance but first floor is more quieter. Service is really good. Table service is also available. Order kiosk displays neat menu and easy to order. Overall a very good place to have a happy meal.,2025-06,26,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",14
+3,2025-08-21 12:03:36+00:00,"Everything was ok for me on my first experience not good not bad kind of decent experience I had, waited long actually to visit the place as it is hugely crowded always. Coming to dishes i am basically a vegetarian there is not too much options available but there is quite a few I tried mexican veg burger, paneer wrap, Oreo mcflurry. The dessert was too good burger and wrap decent. Definitely will visit again with few more people to try more varieties. Also felt cost is also on higher end like a star category hotel.",2025-08,34,NEGATIVE,"['FOOD_QUALITY', 'PRICING', 'WAIT_TIME', 'INFRASTRUCTURE']",12
+5,2025-06-20 05:56:27+00:00,"Awesome ambiance & customer care...yummy korean Mc Egg Burger,Mc Cheese Veg Burger & Cappucino..Nice Takeaway package of Mango McFlurry & Chicken Nuggests",2025-06,25,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE', 'PARKING', 'DELIVERY']",5
+5,2025-04-26 10:08:55+00:00,"I had a wonderful experience at this McDonald’s outlet!
+The service was excellent — my order was taken promptly, and the food was served hot, fresh, and exactly as expected.
+A special thanks to Sowmiya, who attended to me with a friendly smile and made sure everything was perfect.
+Her polite and professional attitude really made my visit enjoyable.
+It’s refreshing to see such great service along with delicious food.
+Will definitely be visiting again soon!",2025-04,17,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'INFRASTRUCTURE']",10
+5,2025-07-18 12:33:49+00:00,First time ordered here through Zomato.. The burger was so good..The bun and the chicken were tender and soft.. and the drinks are my absolute favourite.. give it a try guys.. The price falls on the higher side yet worth the cost..,2025-07,29,POSITIVE,"['FOOD_QUALITY', 'PRICING', 'WAIT_TIME', 'DELIVERY']",12
+3,2025-04-07 11:42:14+00:00,"It was very crowded as usual. I ordered most of their value combos. And waited for almost an hour. But when I tried it after it came to my home. I was disappointed with their taste actually most of their burgers were soggy and didn't have much stuffing . The only good thing was mcpuff which was unique. And their sides were also in small proportions. Overall, it wasn't worth it. I haven't tried their deserts/beverages though. So I can't comment on those.",2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'PRICING', 'WAIT_TIME', 'INFRASTRUCTURE']",11
+5,2025-09-17 19:34:18+00:00,"More space is available as they have two floors for dining,  Table service is also there. You can order from the kiosk as well.
+
+Food is as usual in McDonald's
+
+When coming to parking,  in front of the store there is only very less parking , you have to make use of the service road and nearby street. Little difficult in peak hours",2025-09,38,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",19
+4,2025-06-12 12:46:45+00:00,"This has a new  ambience and the food here is worth. Loaded fries, try combos, and must have their muffins which are great. Could improve their ice coffee. Burgers here are really gud.",2025-06,24,POSITIVE,"['FOOD_QUALITY', 'PRICING', 'AMBIENCE']",12
+4,2025-06-04 14:51:37+00:00,Good place to hangout.Parking space is available.Multiple food options are available including economical combos. Restrooms are available.You may enjoy food with a glimpse of by pass road.Self-ordering kiosk is also available for placing quick order.,2025-06,23,POSITIVE,"['FOOD_QUALITY', 'HYGIENE', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",14
+5,2025-07-13 11:58:59+00:00,Really good food. Great burgers and the cafe part was unexpectedly good.,2025-07,28,POSITIVE,['FOOD_QUALITY'],11
+2,2025-11-02 05:09:43+00:00,"Multiple visits, same experience - this McDonald’s in Madurai seriously needs a revamp.
+
+The staff are busy laughing and chatting with each other instead of attending to customers.
+Basic courtesy and a welcoming attitude are missing.
+
+When customers approach the counter, there’s no guidance, and even simple requests like swapping a drink get an eye-roll in response.
+
+Nobody seems to know what’s actually available in the kitchen. Every item we ask for, we get a “please wait” and after a long pause, “not available.”
+This repeats until we lose patience. Even then, the staff can’t clearly list what is available.
+
+Self-ordering kiosks work only sometimes. Even if they work, customers are forced to stand in queue again for payment -completely defeating the purpose.
+
+Cleanliness is poor: greasy tables, flies, and mosquitoes around the dining area. Despite giving table numbers, staff still roam around asking names and repeating orders.
+
+No one guides parking outside, and most items shown as “available” on the McD app/Swiggy/Zomato magically become “not available” in person.
+
+This outlet needs proper staff training, hygiene checks, better management, and customer-focused service.
+
+McDonald’s is a global brand and Madurai customers expect better.",2025-11,44,NEGATIVE,"['SERVICE', 'STAFF', 'HYGIENE', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING', 'DELIVERY']",5
+3,2025-05-30 10:41:08+00:00,"McDonald's offers quick service and a familiar menu, but the taste and quality can be inconsistent.
+Good for a budget-friendly meal, but not ideal for those seeking a premium dining experience.",2025-05,22,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'WAIT_TIME']",10
+3,2025-03-31 09:24:58+00:00,"We go to the mc Donald's at evening time there is huge crowd. And we ordered some food and we at just 10 to 15 mins only.
+
+Food:
+
+That chicken tastes was good but some piece of chicken have huge oil other than its good to eat. This time we didn't try burgers
+And other food items 👍
+
+Service :
+Service was good and (Akalya) this staff was such a good and humble person. She treated as like her friend's. 🤝❤️
+
+Atmosphere :
+It's such a good neat and clean area. Even it's busy time they maintain the cleanliness. In floor and tables 👏👏👏
+
+Best time to spend here :5.00 pm to 9.00pm
+It's my opinion guy's 😊
+
+@the_cornering_knight_93 any feedback at Instagram",2025-03,14,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE', 'STAFF', 'HYGIENE', 'WAIT_TIME', 'INFRASTRUCTURE']",9
+3,2025-10-15 16:23:00+00:00,"Positive thing - good customer service, they treat customers really good, ambience is good but full of Mosquitoes, kindly do something about this issue. My personal opinion I don't like sauces they use in the burger and the fries ,sauces are too salty, improve the taste of sauces , i ate only veg, I don't know about non veg options. The taste of veg burgers could have been much better. I expected a lot but didn't match the expectations. You should improve the taste of the veg burgers.",2025-10,42,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE', 'PARKING']",16
+5,2025-04-15 02:13:33+00:00,First and only McDonald’s in Madurai at Bypass road. Table service is available both in the ground and first floor. Ordering kiosk also available. Dishes are standard and good.,2025-04,16,POSITIVE,"['SERVICE', 'INFRASTRUCTURE']",2
+5,2025-04-02 06:15:56+00:00,"Love to Have Mcdonalds at  Namma MADURAI 💛〽️ Morning and Lunch hours are Relaxing.. Dinner times are very busy, plan accordingly before visiting.. Vegiees and Non veg both have equal dishes and enjoy the varieties of drinks and deserts available..",2025-04,14,POSITIVE,"['WAIT_TIME', 'INFRASTRUCTURE']",6
+1,2025-06-14 19:15:45+00:00,"Worst ever fried chicken in my life i had…decomposed chicken
+
+At the time of my visit 4 to 5 kids had the same chicken.
+
+Plzz be loyal to the customer and your earnings @mcdonalds Madurai",2025-06,24,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME']",19
+2,2025-06-07 14:51:04+00:00,I have ordered oreo frappie  for 264rs no whipped cream is added instead i can drink road oreo milk shake for 90rs  worst experience need to change the atmosphere for cafe properly.,2025-06,23,NEGATIVE,['AMBIENCE'],14
+1,2025-10-21 14:43:49+00:00,Worst Maharaja Veg burger. Slow service,2025-10,43,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME']",14
+1,2025-08-01 10:24:45+00:00,fried chicken is really very worst…. Some bad smell in fried chicken,2025-08,31,NEGATIVE,['FOOD_QUALITY'],10
+1,2025-10-29 14:10:51+00:00,Customer service very worst...I order bucket chicken but chicken smell very bad I need ask the manager change tha product then manager attitude very worst..no change product i loose money ..i will not reapt again McDonald's...I sure refer friend and family only KFC... McDonald's management please check in our shop.... U loose customer in future,2025-10,44,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'PRICING', 'STAFF']",14
+5,2025-11-22 14:27:55+00:00,Spent a quality time with my family had an beautiful experience at mcD madurai ambiance was perfect and specially the staff was amazing feels very humble,2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'WAIT_TIME']",14
+3,2025-07-30 04:09:38+00:00,"The food at this foreign corporate restaurant was truly impressive—hot, spicy, crispy on the outside, soft inside, and incredibly fresh. Everything tasted great and lived up to expectations. However, it's important to note that there’s no enough cooling on the ground floor, which made the seating there a bit uncomfortable.",2025-07,31,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",4
+5,2025-09-12 10:22:48+00:00,"Staff Durga did a fantastic service, nice ambience....",2025-09,37,POSITIVE,"['SERVICE', 'AMBIENCE', 'STAFF']",10
+3,2025-08-01 14:28:18+00:00,Food was average but we have to wait for more time if you come on weekends. .,2025-08,31,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME']",14
+5,2025-05-17 07:23:46+00:00,"Sowmya
+Good atmosphere and service very nice",2025-05,20,POSITIVE,"['SERVICE', 'AMBIENCE']",7
+2,2025-04-22 16:32:55+00:00,It is surprise to see a McDonald's outlet which is opened less than a month has multiple hygiene & food issues. Place is untidy and they don't have cold drinks claiming they have refrigerator issues.,2025-04,17,NEGATIVE,"['FOOD_QUALITY', 'HYGIENE', 'INFRASTRUCTURE']",16
+4,2025-05-10 17:21:19+00:00,"Little bit costlier. Tried burger , nuggets and cold coffee. Everything is good. In Cold coffee ice cubes to be reduced and quantity of coffee is less. Can try once.",2025-05,19,NEUTRAL,"['FOOD_QUALITY', 'PRICING']",17
+4,2025-09-06 15:09:14+00:00,"“I felt that something was missing in the taste of the food. Since it was a sunny day, the temperature inside could have been maintained better for a more comfortable dining experience.”",2025-09,36,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",15
+5,2025-03-30 16:48:56+00:00,"I'm Lovin' It, At last McDonald's in Madurai. Love the atmosphere, Service is excellent, there are lots of staffs working, so you get your order quick even in crowd packed times.",2025-03,13,POSITIVE,"['SERVICE', 'AMBIENCE', 'STAFF', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",16
+1,2025-09-24 15:55:19+00:00,"Ordered twice online from this McDonald's outlet and both times received extremely watered-down cold coffee. It was overloaded with 15–20 ice cubes, making it taste like plain iced water. Definitely not the quality you'd expect from McDonald's. Disappointed that the issue repeated despite giving it another chance. Needs serious improvement in drink preparation. Not ordering beverages from here again.",2025-09,39,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME', 'DELIVERY']",15
+5,2025-07-26 17:52:31+00:00,So Happy to know that an International level Burger Restaurant is in Mdu 💯😉 Really Enjoyed the taste of the Burger and found a lot of Varieties from Medium to Large Burgers  🍔 and the Desserts are always so Special in Mc Donald's 💯 Especially the Mississipi Mud Shake 👍 is a perfect Blended Shake 👍for a Summer 💯 Enjoyed my Lunch 😁 so happy cause had a very Good Meal ☺️.,2025-07,30,POSITIVE,"['FOOD_QUALITY', 'PARKING']",17
+1,2025-08-09 17:56:44+00:00,"I ordered a burger and french fries from McDonald's through Swiggy today. Unfortunately, the food I received was not hot — the french fries were completely cold.
+This was very disappointing, especially since it was late at night (around 11 PM) and I was very hungry. I expected fresh and warm food, but the quality was far below McDonald’s standards.
+I also raised a complaint with Swiggy, but did not receive proper support or resolution.
+I request you to please look into this matter and ensure better quality checks for future orders. I hope you can take steps to improve the delivery experience and address my concern appropriately.",2025-08,32,NEGATIVE,"['FOOD_QUALITY', 'DELIVERY']",17
+3,2025-10-28 18:13:09+00:00,"Ordered spicy chicken fries,chicken burger & Oreo sundae .As we expected, the food was not tasty. The mayo had a  chemical taste and didn’t taste good. Really disappointed with the taste.",2025-10,44,POSITIVE,['FOOD_QUALITY'],18
+5,2025-04-30 06:18:15+00:00,Nice and quite place for a meal. GEL sowmiya was very customer friendly and attentive.,2025-04,18,POSITIVE,"['STAFF', 'INFRASTRUCTURE']",6
+1,2025-07-10 10:13:02+00:00,"I recently visited the McDonald's outlet in Madurai and was quite disappointed with the service I received. One of the staff members wearing a greenshirt women interacted quite harshly, showing poor hospitality and attitude during my visit.
+
+As a loyal customer, I believe McDonald's stands for friendly service and a welcoming experience, but this interaction felt far from that. I request that proper training or counselling be provided to ensure better guest service and improved staff behaviour in future.",2025-07,28,NEGATIVE,"['SERVICE', 'STAFF', 'INFRASTRUCTURE']",10
+1,2025-04-11 15:42:03+00:00,Such a worst McDonald's outlet in madurai. Nothing is maintained. At peak friday evening there is not stock on chicken fries. Electricity maintainance is not there. Coke machine is repaired. Very bad .,2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",15
+5,2025-05-05 11:29:11+00:00,Atmosphere was good.. taste good. Price was also ok. Good place to spend some time with family specially kids.,2025-05,19,POSITIVE,"['FOOD_QUALITY', 'PRICING', 'AMBIENCE', 'WAIT_TIME', 'INFRASTRUCTURE']",11
+5,2025-07-21 08:07:26+00:00,"Nice service , good ambience, well maintained restrooms good place to hang out ..
+Durga helped us ordering in sok so kind of her",2025-07,30,POSITIVE,"['SERVICE', 'AMBIENCE', 'HYGIENE', 'INFRASTRUCTURE']",8
+5,2025-04-10 13:21:09+00:00,"Staff service has been good. They have on their toes. Even during heavy rush hours they have been polite and attended to our need. I would like to appreciate Mr. Venkatesh for helping us in placing our order and timely serving.
+Thumbs up to all other staff too.",2025-04,15,POSITIVE,"['SERVICE', 'STAFF', 'WAIT_TIME', 'INFRASTRUCTURE']",13
+5,2025-08-25 07:07:54+00:00,Super service for durga very good very nice,2025-08,35,POSITIVE,['SERVICE'],7
+5,2025-11-22 07:58:36+00:00,"Customer service super (eswari)
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+1,2025-04-24 02:55:18+00:00,"Had a very bad experience starting from parking, ordering, waiting, delivery at counter to the taste of food.  Poor management of crowd , looked like we have entered a vegetable market. Kiosk qty may be increased as we are not able to order at our convenience as people in line keep starring at you. Worst part is after order to collection of your order- Total mismanagement.  I waited for almost 45mins though the order was ready in 30min and my packing was kept in delivery counter. The staff managing delivery counter is horrible and didn't respond properly when asked about my order unaware of my parcel kept in their table. Regular cleaning of table not done. Need to insist on waiters two to three times.  Last part I thought food will be good, but it turns out to be most disappointing one with poor  taste, portion and insufficient amount of dips for main dish. Needs a lot and lot of improvement.
+Pro: Easy to identify, plenty of parking space in bypass road",2025-04,17,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'HYGIENE', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING', 'DELIVERY']",2
+5,2025-08-21 09:43:39+00:00,Nice service for durga& good quality for food,2025-08,34,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+2,2025-06-06 20:09:14+00:00,"If you prefer McDonald's for its quality of service and atmosphere, please avoid this branch. There was 1 split AC for the whole upper floor due to repair issue. That particular floor was hot and humid. They provide your order partially and give the remaining item after you are done with your meal. The lower floor with its order desk was like a local bazaar without any proper order to the place.
+
+The only McDonald's in madurai shows the pathetic Indian way of service delivery once again. This shows the promise of global standards even by such a reputed brand faces such a daunting challenge in the Indian business ecosystem.
+
+Again, I am saying it's not only the food that matters, but the service delivery and customer experience. Don't prefer it if you have any sort of McDonald's experience in other regions like the Middle East. It's not worth the hassle.
+
+PS (to whomever it may concern) - I have already shared my feedback through the link I received with the SMS for the order. Also I have clearly stated my complaints in this message. Let’s see what improves. I won’t come again to this branch, but we will know of any improvement from future reviews here.",2025-06,23,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'PRICING', 'AMBIENCE', 'INFRASTRUCTURE', 'DELIVERY']",20
+5,2025-11-24 09:20:18+00:00,"Food quality 👌
+Customer service super 👌 Eswari",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+2,2025-08-04 04:57:40+00:00,"I thought something different in burger but nothing only name think so, I have tried lot burger shop they are good over crowd Billing slow mostly server issue so they bill slowly ok to try one time",2025-08,32,NEGATIVE,"['FOOD_QUALITY', 'STAFF', 'WAIT_TIME', 'PARKING']",4
+5,2025-08-26 06:19:19+00:00,Good service &good atmosphere for durga,2025-08,35,POSITIVE,"['SERVICE', 'AMBIENCE']",6
+1,2025-06-26 06:04:09+00:00,"My 4 year old kids experienced severe food poisoning after taking mc cheese veg burger on Tuesday evening. 24 Th June, 2025. I know it’s of no use complaining such a big brand. But still who ever reads this at least avoid giving for little kids",2025-06,26,NEGATIVE,['FOOD_QUALITY'],6
+5,2025-11-24 07:10:18+00:00,"Customer service super Eshwari
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+1,2025-11-05 14:18:16+00:00,Not good as we expect . Food taste is bad . Smells like something different. Need to improve taste and quality,2025-11,45,NEGATIVE,['FOOD_QUALITY'],14
+1,2025-06-13 16:38:33+00:00,Very bad.      Rate  much higher.,2025-06,24,NEGATIVE,['GENERAL'],16
+5,2025-11-20 08:31:14+00:00,"Service is super 👌
+Customer service super 👌
+McDonald's food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+1,2025-06-13 04:13:34+00:00,"Had one of the worst experiences at McDonald’s, Kalavasal, Madurai. I ordered burgers, fries, and chicken legs. First, there was a delay in serving, and then the food, especially the chicken, was clearly old and fried in reused oil. It tasted weird and spoiled — I ended up vomiting on my way back home. Totally unacceptable from a global brand like McDonald’s. Please take food safety seriously before someone ends up in the hospital. Never going back to this branch again.",2025-06,24,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE']",4
+5,2025-09-18 10:16:02+00:00,Good atmosphere &nice service for dirga,2025-09,38,POSITIVE,"['SERVICE', 'AMBIENCE']",10
+5,2025-08-12 10:22:21+00:00,Good service nice experience for durga,2025-08,33,POSITIVE,['SERVICE'],10
+5,2025-11-27 02:52:26+00:00,"This is Jehiel
+I like the food
+Especially the burger
+Thank you so much!!",2025-11,48,POSITIVE,['FOOD_QUALITY'],2
+5,2025-06-16 11:49:52+00:00,Eugine dass he is so good in service... 😇The service was so excellent and his taking car of the customer is good...... Keep supporting 💪💪to EEUGINE DASS😎😎....... Thanku for this kind of people here to take care of the customer....... ✌✌🤘🤞🤞,2025-06,25,POSITIVE,"['SERVICE', 'PARKING']",11
+1,2025-09-11 16:39:08+00:00,"Worst, dont buy anything in this restaurant",2025-09,37,NEGATIVE,['GENERAL'],16
+1,2025-09-10 16:41:13+00:00,"The service is very very worst, they forgot to give me the food I ordered, I have to ask it myself every time.
+Comparing with Other outlets service is Total waste..",2025-09,37,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME']",16
+5,2025-06-11 11:45:49+00:00,Good service and good atmosphere friends staff sowmiya,2025-06,24,POSITIVE,"['SERVICE', 'AMBIENCE', 'STAFF']",11
+2,2025-05-25 10:49:37+00:00,"Price of Mango flavoured items are not explicitly mentioned creating confusion. Billing is a big hassle - upi not working, or need exact change in cash. Supervisor/Manager is indifferent to such problems. Came out without getting anything",2025-05,21,NEUTRAL,"['PRICING', 'STAFF', 'INFRASTRUCTURE']",10
+2,2025-10-29 05:15:48+00:00,Mayonnaise is not taste good very very disappointment fried chickens are too large to eat can make it smaller with many pieces and that's look neat and comfy to eat,2025-10,44,NEUTRAL,['FOOD_QUALITY'],5
+5,2025-07-24 07:55:56+00:00,Good service & atmosphere for durga,2025-07,30,POSITIVE,"['SERVICE', 'AMBIENCE']",7
+4,2025-09-08 06:00:02+00:00,"McDonald's on By-Pass Road in Madurai opened at the right time. People in Madurai were getting tired of the undercooked and greasy chicken from KFC. The offerings at McDonald's are refreshing and diverse. I would say the burgers really hit the spot. The cheese fries could use a little more flavor. My favorite, the McCafe ice cream, was excellent. However, the place felt a bit congested, and it almost seemed like someone was always watching you.",2025-09,37,POSITIVE,"['FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE']",6
+1,2025-08-23 06:09:31+00:00,"Had very worst Fried Chicken, even in small shop they are giving fresh chicken, even it's a very big brand still not providing fresh chicken I had stomach ache till now after a eating single piece of FC , I am not suggesting for kids it may leads to serious cation",2025-08,34,NEGATIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",6
+5,2025-09-25 14:41:58+00:00,Had a dinner at McDonald's Byepass Madurai. Received very good customer service especially from your executive Ms Rajeswari. 👌👌👍👍,2025-09,39,POSITIVE,['SERVICE'],14
+5,2025-08-17 07:15:32+00:00,Nice food & good quality super service for durga,2025-08,33,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-04-11 09:09:17+00:00,"I visited McDonald's today for the second time, and once again, I was warmly welcomed by the staff. I would like to specifically mention Akalya, whose assistance and guidance made the experience truly special. She treats every guest like a family member, making the visit feel even more welcoming. As for the food, the quality and taste were exactly as expected. Overall, a great experience!",2025-04,15,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'WAIT_TIME', 'INFRASTRUCTURE']",9
+1,2025-05-20 17:31:24+00:00,Most of the time the kiosk card machine will not work you have to run between machines to machines I tried in 3 machine and then the last worked.i also highlighted the same to the staff .if you order any  extra sauce  or millet bun they will say it’s not there faced the same experience twice The chocolate shake was good initially when the outlet was opened when I went for the second time it tasted worst. Overall the quality  got degraded slowly .  Food quality and kiosks services have to to be improved a lot.,2025-05,21,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",17
+5,2025-09-11 09:48:18+00:00,Super food & nice atmosphere service is good for durga,2025-09,37,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE']",9
+5,2025-09-12 10:06:22+00:00,They fairly serve gud service @ this location.My favourite is Mcswirl🍦such a creamy Dessert👍.,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-10-28 08:44:27+00:00,It's even better when wash rooms and wash basins kept in both floors,2025-10,44,POSITIVE,"['HYGIENE', 'INFRASTRUCTURE']",8
+5,2025-09-12 10:52:10+00:00,Nice super service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+2,2025-07-05 15:02:56+00:00,Not keeping cheese for McSpicy chiken. This has to be taken care. Taste is moderate for the stuffs which we bought. Other items we dont know.,2025-07,27,NEGATIVE,"['FOOD_QUALITY', 'PARKING']",15
+1,2025-04-13 15:41:53+00:00,"French Fries served here are very cold. Atmosphere inside was very hot due to lack of proper air conditioning. Place is overcrowded and wait for long time to get food delivered. Try it once yourself and feel my restaurant experience. Overall, visit this place with zero expectation and it’s a one time try food chain. Needs improvement to sustain in long run.",2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'AMBIENCE', 'WAIT_TIME', 'INFRASTRUCTURE']",15
+5,2025-08-10 10:13:33+00:00,Tasty very good & good service for durga,2025-08,32,POSITIVE,['SERVICE'],10
+5,2025-08-12 07:31:54+00:00,Good service durga mam i was enjoy that moment thanks for your service,2025-08,33,POSITIVE,['SERVICE'],7
+5,2025-07-23 11:26:42+00:00,Super & excellent service for durga,2025-07,30,POSITIVE,['SERVICE'],11
+5,2025-11-20 08:12:05+00:00,"Service super  , food quality super.",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-04-19 07:52:34+00:00,"Visited McDonald's recently and had a delightful experience! The food was consistently great—fresh, flavorful, and served promptly. However, what truly made my visit memorable was the exceptional service provided by Akalya",2025-04,16,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-05-24 10:28:49+00:00,Nice to experience.,2025-05,21,POSITIVE,['GENERAL'],10
+1,2025-04-18 16:30:14+00:00,We arrived mc d at 9 : 00 and ordered at 9 : 30 the casier was so rude that he asked me what is Americano.. we were waiting for our food for more than 1 hour and it's 10 : 30. We still didn't get our food. Its gonna be 11.. and still we r starving.. pls mc d make it fast we r hungry...... Dai seriously the waiters r low key sus bruh...,2025-04,16,NEGATIVE,"['FOOD_QUALITY', 'STAFF', 'WAIT_TIME']",16
+5,2025-08-05 06:34:27+00:00,Best service & very good crispy chicken nice service for durga,2025-08,32,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+5,2025-04-13 12:42:11+00:00,Nice Place. Good Food. Great Hospitality. We were attended by Ms.Akalya. She was so Patient and assisted us in explaining the wide range of Food available here. Overall had a Great Experience at Mc D Madurai. Thank you…,2025-04,15,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",12
+1,2025-09-18 03:27:25+00:00,"I ordered a chicken burger as takeaway, but when I opened it at home, I was very disappointed. The burger was not heated, and the cheese wasn’t even melted. Overall, a very bad experience and not worth the money.",2025-09,38,NEGATIVE,"['FOOD_QUALITY', 'PRICING', 'DELIVERY']",3
+5,2025-08-12 10:24:34+00:00,Good food very tasty & nice service for durga,2025-08,33,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+1,2025-11-07 14:49:13+00:00,There no ac or ventilation upto 10:00am and service need to be improved,2025-11,45,NEGATIVE,"['SERVICE', 'INFRASTRUCTURE']",14
+5,2025-08-25 08:58:43+00:00,Good atmosphere & nice service for durga,2025-08,35,POSITIVE,"['SERVICE', 'AMBIENCE']",8
+5,2025-03-30 16:03:43+00:00,"Today is opening day. Too much crowd due to first day :) I could spot 100+ people and then decided to take away instead of dine-in.
+
+Delivery order experience is awesome and fast inspite of crowd. I've ordered McCheese and Mcspicy veg / fries. Order is ready within 15 minutes.
+
+All of the items are marvellous. Especially the paddy of the burger tastes same as how it tasted in Vega mall bangalore. McD maintains same quality and taste in all retail - hats off to their process.
+
+Definitely would be #1 in Madurai for its taste. The nearby K*C should improve  to compete with this giant. Let us wish McD takes the bar very high so that all other vendors improve as well.
+
+While I'm liking McD first branch in Madurai, it is very sad to see that all of the road-side shops in bye-pass road SS colony/kalavasal were taken down by corporation due to complaints of nuisance. I loved the street food in this stretch than corporate foods. I miss my kalan / masala poori vendor near Nach for sure. Let us bring them back as well without causing much disturbance to public.",2025-03,13,POSITIVE,"['FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE', 'DELIVERY']",16
+4,2025-05-26 11:34:07+00:00,I am visiting McDonalds for the second time service and atmosphere was good and Jenifer and durga welcomed well and greeted us well. Fried chicken when compared to kfc it is not better than kfc. Burgers are good. Price is costly,2025-05,22,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'PRICING', 'AMBIENCE', 'WAIT_TIME']",11
+5,2025-06-16 11:53:36+00:00,Engine doss delicious food he was kind in his work we are very happy with his supply and kindness of him,2025-06,25,POSITIVE,['FOOD_QUALITY'],11
+1,2025-06-01 03:44:28+00:00,"When I saw the burger size from this Mcdonald shop, I really shocked seeing the BUN size they used for burger is very small & thin. I have never seen such a small,thin BUN used for burger in the world. I think,This shop owner specially preparing this bun having his own bakery. very worst. Unworthy burger for the price. Surprise to see some good reviews. I dont want Mcdonald experience in Madurai. Spoiling the Mcdonald reputation.",2025-06,22,NEGATIVE,"['FOOD_QUALITY', 'PRICING']",3
+5,2025-08-14 10:29:35+00:00,Super atmosphere & service for durga,2025-08,33,POSITIVE,"['SERVICE', 'AMBIENCE']",10
+5,2025-09-09 18:52:36+00:00,Good quality maintained like other branches and spacious also.,2025-09,37,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",18
+4,2025-06-18 06:45:59+00:00,Newly opened and service is fast and sitting space also good. Parking is safe.,2025-06,25,POSITIVE,"['SERVICE', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",6
+5,2025-09-18 10:14:13+00:00,Friendely service for durga akka,2025-09,38,POSITIVE,['SERVICE'],10
+5,2025-11-23 09:21:02+00:00,Food tastes gud and good service.,2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+1,2025-05-20 11:32:24+00:00,Had worst experience in taste chicken pieces were under cooked and bad smell are coming in the piece service was good by prince he replaced the piece still other piece also had the same problem manager is not responding properly,2025-05,21,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'INFRASTRUCTURE']",11
+5,2025-09-15 09:50:19+00:00,Super good service for durga,2025-09,38,POSITIVE,['SERVICE'],9
+5,2025-11-21 11:37:47+00:00,"Customer service super
+Food quality super
+McDonald's super brand",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",11
+5,2025-07-19 11:22:28+00:00,Excellent service& hospitality durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-04-18 03:00:18+00:00,Good to see Most affordable McD in Madurai. Ambience is really a awesome and good .Burger Quality is very good and freshly served. Since it's freshly prepared need some patience to get food for 5 to 15 Min depends on crowd and food .,2025-04,16,POSITIVE,"['FOOD_QUALITY', 'AMBIENCE']",3
+5,2025-09-13 10:52:20+00:00,Excellent service & nice food for durga,2025-09,37,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-06-25 08:07:16+00:00,"spicy and tasty burger. Very nice 👍🏻🙂
+Service is the best for Mr Chandru",2025-06,26,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-04-10 12:48:08+00:00,MOSS AGALAYA FAN CLUB PRESENTS MCD ROCKS GUYS PLZ DO VISIT,2025-04,15,POSITIVE,['GENERAL'],12
+5,2025-04-14 12:33:09+00:00,"I would like to share one thing here!
+
+Ms. Akalya, one of the sales executive of Mc Donald's, Madurai has proven extremely good in customer care.
+On so many occasions, she helps with real enthusiasm.
+Very nice experience there!",2025-04,16,POSITIVE,['PARKING'],12
+5,2025-06-25 08:20:24+00:00,"Food, atmosphere and service is tha best. Mr. Chandru",2025-06,26,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE']",8
+5,2025-06-19 08:04:17+00:00,Chandru service is Very good and he's  Service is so statisfy,2025-06,25,POSITIVE,['SERVICE'],8
+1,2025-05-17 12:01:44+00:00,Food is normal. The price is high. Very bad service. Unable to manage crowd. Don't just waste your money.,2025-05,20,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'PRICING']",12
+2,2025-06-01 10:21:13+00:00,"I visited around 3.30Pm there is no cooling in A.C, sweating happened and informed but nothing happened 🌞",2025-06,22,NEGATIVE,['INFRASTRUCTURE'],10
+5,2025-05-26 11:47:18+00:00,All are good... especially service was so Good and mrs Jeni too...her behaviour so humble...,2025-05,22,POSITIVE,['SERVICE'],11
+5,2025-11-24 09:26:40+00:00,"Custemer services super
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-05-27 04:51:53+00:00,"Best food best service ever I had
+Mrs Durga served us well",2025-05,22,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",4
+5,2025-06-08 11:13:15+00:00,Service very nice for durga,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-06-06 05:15:59+00:00,Good service and good hospitality it was very nuce service dhurga,2025-06,23,POSITIVE,['SERVICE'],5
+5,2025-06-25 08:14:14+00:00,Good store and service very nice for mr. Chandru,2025-06,26,POSITIVE,['SERVICE'],8
+5,2025-04-20 06:12:43+00:00,Soumya Mam Received Us And Her Service At Madurai MC Donalds Was Excellent. It Was Our 3rd Time But Never Disappointed.,2025-04,16,POSITIVE,"['SERVICE', 'WAIT_TIME']",6
+5,2025-09-15 09:48:30+00:00,Nice friendly service for durga,2025-09,38,POSITIVE,"['SERVICE', 'STAFF']",9
+1,2025-09-27 12:10:43+00:00,"Fried chicken was not cooked perfectly
+Taste was also bad🙁
+Burger is good
+French fries also was not good",2025-09,39,NEUTRAL,['FOOD_QUALITY'],12
+1,2025-05-19 02:49:02+00:00,The fried chicken taste and smell was very foul similar to a stale meat and The chicken was not properly cooked inside so please rectify this problem so that it doesnt happpen in The future,2025-05,21,NEGATIVE,['FOOD_QUALITY'],2
+1,2025-09-30 17:28:57+00:00,"Since staff are below 25, Kitchen and service staff playing inside.
+It may because of new restaurant.",2025-09,40,NEGATIVE,"['SERVICE', 'STAFF']",17
+5,2025-04-19 07:06:25+00:00,Service nice quality good and service good specially sowmiya,2025-04,16,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+1,2025-05-01 13:29:10+00:00,"Burger was served without lettuce but for the same price. Whatever we asked it was replied it will take more time to serve. It's been felt that ""do you really want to place order ???"" 😕 very bad and pathetic service and quality isn't exactly like MC DONALD'S!!!!!",2025-05,18,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'PRICING', 'WAIT_TIME', 'INFRASTRUCTURE']",13
+1,2025-10-05 19:06:21+00:00,This is original MeD? Not good comparing with Chennai and Singapore very poor taste,2025-10,40,NEGATIVE,['FOOD_QUALITY'],19
+5,2025-06-02 11:17:24+00:00,Super & excellent service for durga,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-06-07 08:11:13+00:00,Cafe drinks super  and neat ambiance Mr.kaviyan pleased with his kind and polite gesture....,2025-06,23,POSITIVE,['GENERAL'],8
+3,2025-06-16 14:28:51+00:00,"As a Hindu vegetarian, the smell of non-vegetarian food was very unpleasant for me.",2025-06,25,NEGATIVE,['FOOD_QUALITY'],14
+1,2025-08-18 18:55:53+00:00,Mexican burger I purchased it’s  number one waste burger ipdi waste mathiri 1st time saptan,2025-08,34,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME']",18
+5,2025-04-04 15:16:33+00:00,Had a great experience of dining here....as usual the taste is at par and the desserts are at an awww feel....Inspite of sonmuch of rish and an hectic sched Mr.Venkatesh was very patient in serving us and very patient in helping with orders.....,2025-04,14,POSITIVE,['FOOD_QUALITY'],15
+4,2025-04-30 04:32:36+00:00,Quite rushy. Maybe due to new opening. Food quality is good. Service also nice.,2025-04,18,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",4
+5,2025-10-28 15:26:40+00:00,"We’ve enjoyed every dishes we tried. In particular, they have fantastic burgers, but everything is amazing! The menu is vast, so there is plenty for everyone to choose from. Lastly, they are always kind to us and their customer service is best in the area!!!!! Kudos to McD Madurai",2025-10,44,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",15
+5,2025-10-12 06:08:29+00:00,Nice food & good hospitality and good service by durga,2025-10,41,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+3,2025-06-02 03:39:08+00:00,Parking just not there ... Going with stilt floor will give more leverage for people with cars to visit... basement filled with staff bikes...,2025-06,23,NEUTRAL,"['SERVICE', 'STAFF', 'INFRASTRUCTURE', 'PARKING']",3
+5,2025-05-18 12:59:55+00:00,"I'm tried first time Mc,
+Really Burger taste good😋 and ambience was nice, lots of staff working there, service was also very good, keep it up guys👍🏼❤️",2025-05,20,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE', 'STAFF', 'WAIT_TIME', 'PARKING']",12
+5,2025-05-26 11:18:12+00:00,"Very good experience , durga  and Jennifer were very kind and were helpful .",2025-05,22,POSITIVE,['GENERAL'],11
+5,2025-07-15 08:17:22+00:00,Nice & good service for durga,2025-07,29,POSITIVE,['SERVICE'],8
+5,2025-06-25 08:03:23+00:00,"Service provider Mr.Chandru best 👍
+Food bagging good",2025-06,26,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-06-19 06:29:59+00:00,"MDS is good service and food very nice.
+Mr. Chandru",2025-06,25,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+5,2025-06-21 13:37:58+00:00,Good gesture by Mr kaviyan he is quick and kind responding,2025-06,25,POSITIVE,['WAIT_TIME'],13
+1,2025-07-10 05:41:43+00:00,Food good but the service and cleaning still need work .,2025-07,28,NEUTRAL,"['SERVICE', 'FOOD_QUALITY', 'HYGIENE']",5
+5,2025-11-21 11:54:56+00:00,"Delicious foods and drinks, really enjoyed it very much",2025-11,47,POSITIVE,['FOOD_QUALITY'],11
+5,2025-06-08 11:34:24+00:00,Mr. Prince service is really good and impressive. Thank you .,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-06-02 11:14:34+00:00,Good excellent durga service,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-04-29 04:34:17+00:00,Good service and good atmosphere quick response by sowmiya,2025-04,18,POSITIVE,"['SERVICE', 'AMBIENCE', 'WAIT_TIME']",4
+3,2025-05-27 04:54:02+00:00,"Wonderfully experience at McDonald’s today what an atmosphere
+Durga and team served us well today mrng had a wonderful breakfast here",2025-05,22,POSITIVE,"['AMBIENCE', 'WAIT_TIME']",4
+1,2025-04-08 13:48:06+00:00,"I have eaten McDonald's food in many countries, and I have eaten it in other places in my country, and the McDonald's food in Madurai is very bad. No one should buy the chicken. It is very bad. It is very spicy and has little flavor. Except for the ice cream, nothing is good…",2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",13
+5,2025-09-11 09:41:39+00:00,Service is very good for durga,2025-09,37,POSITIVE,['SERVICE'],9
+5,2025-05-06 10:14:57+00:00,"Service is too good, especially Durga she is so helpful and friendly",2025-05,19,POSITIVE,"['SERVICE', 'STAFF']",10
+5,2025-07-28 09:48:15+00:00,"Yummy fried chicken wings..
+Good service good ambience",2025-07,31,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE']",9
+5,2025-04-21 06:44:16+00:00,Very nice customers service.... Seetha mam very sweet and smile to receive my food 💜😊,2025-04,17,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+5,2025-07-16 09:37:27+00:00,Nice good service durga,2025-07,29,POSITIVE,['SERVICE'],9
+5,2025-04-30 11:59:43+00:00,Had a good experience here. Sowmiya treated us good and really appreciate the service.,2025-04,18,POSITIVE,['SERVICE'],11
+5,2025-04-01 07:10:59+00:00,SOK system guided by Akalya mam to order food was very helpful and most of the staff were friendly. The quality of the food is also good.,2025-04,14,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF']",7
+5,2025-08-25 09:25:17+00:00,Nice food &service  for durga,2025-08,35,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-08-05 07:21:00+00:00,Super tasty burger& good service for durga,2025-08,32,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-09-18 10:05:44+00:00,Nice excellent service for durga,2025-09,38,POSITIVE,['SERVICE'],10
+5,2025-06-20 11:04:15+00:00,"Service is polite and quick, happy to visit 😊.",2025-06,25,POSITIVE,"['SERVICE', 'WAIT_TIME']",11
+5,2025-05-20 05:55:59+00:00,It was very nice experience and good device dhurga and seetha,2025-05,21,POSITIVE,['GENERAL'],5
+5,2025-04-07 14:39:58+00:00,Ms. Akalya had given a kind and respectful service which made me to think of coming to McDonald's again. Good to have such people with kind and true responsibility ❤️💕,2025-04,15,POSITIVE,['SERVICE'],14
+5,2025-09-06 10:22:26+00:00,Nice food & service for durga,2025-09,36,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-10-08 07:11:03+00:00,Nice excellent service for durga,2025-10,41,POSITIVE,['SERVICE'],7
+5,2025-06-19 08:05:54+00:00,MCD service and packing is so good I am very happy with MCD 😊😊,2025-06,25,POSITIVE,"['SERVICE', 'INFRASTRUCTURE', 'DELIVERY']",8
+1,2025-04-07 23:00:13+00:00,"I'm writing this review at 4.09am bcoz of non stop stomach pain, vomiting and diarrhoea all because of McDonald's chicken. The chicken is blunt and it sucks! The burger was okay but idk what causes my stomach pain this much. I'm not new to McDonald's or any fastfood things I've been eating McDonald's for a long time. I tried it in Chennai and it was good, had no problems at all!! But here it's the opposite.. the drinks was good so as the service and atmosphere but we all came for the food that's the main part here if that's bad then what's the use??!! So guys / parents be careful with your selections.",2025-04,15,NEUTRAL,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE', 'WAIT_TIME', 'INFRASTRUCTURE', 'PARKING']",23
+1,2025-04-12 05:07:25+00:00,"The AC wasn’t working. The burger arrived in 10 minutes, but the shake took around 40 minutes and only came after four reminders.
+
+I used to think KFC was the worst, but compared to this place, KFC is much better.",2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE']",5
+4,2025-04-07 19:09:52+00:00,Excellent location and a big space. Has two floors. Some of the food items were cold. Tastes good.,2025-04,15,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE', 'PARKING']",19
+5,2025-05-11 05:50:31+00:00,Good service and good hospitality sok guide very well by sowmiya,2025-05,19,POSITIVE,['SERVICE'],5
+5,2025-04-07 08:00:57+00:00,"Attender - Sowmiya C   - 5/5 Based on her valuable Family members satisfaction.
+
+Had a delightful experience on McDonald's Madurai.
+
+Also we are very happy to have McDonald's Madurai Branch to have good time with family members and enjoy good feasts.",2025-04,15,POSITIVE,"['WAIT_TIME', 'INFRASTRUCTURE']",8
+5,2025-06-16 11:41:23+00:00,Ugin check back and services is good and food also good,2025-06,25,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'INFRASTRUCTURE']",11
+1,2025-08-15 13:53:31+00:00,Very worst fried chicken Vomit doctor fee 500rs,2025-08,33,NEGATIVE,['FOOD_QUALITY'],13
+5,2025-08-09 11:27:46+00:00,Nice & good service for Durga,2025-08,32,POSITIVE,['SERVICE'],11
+5,2025-06-25 08:17:24+00:00,Chandru is tha best service and backing,2025-06,26,POSITIVE,"['SERVICE', 'INFRASTRUCTURE']",8
+5,2025-07-19 11:19:33+00:00,Nice service for Durga anu,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-06-14 11:24:51+00:00,Super service and fast delivery for durga,2025-06,24,POSITIVE,"['SERVICE', 'WAIT_TIME', 'DELIVERY']",11
+5,2025-04-18 11:43:09+00:00,"Superb and delicious foods, great experience, I'm in love it, And Sowmiya greatfull service. Thanks a lot",2025-04,16,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'PARKING']",11
+5,2025-10-19 10:34:24+00:00,Super service by durga,2025-10,42,POSITIVE,['SERVICE'],10
+5,2025-05-02 08:02:21+00:00,Sowmiya have encountered us in a very good manner and all staffs are too Friendly.,2025-05,18,POSITIVE,"['SERVICE', 'STAFF']",8
+1,2025-05-15 16:58:56+00:00,Worst customer service.. Delays in order. Staffs are not knowledgeable. Macds reputation is getting affected,2025-05,20,NEGATIVE,"['SERVICE', 'STAFF', 'WAIT_TIME', 'INFRASTRUCTURE']",16
+5,2025-08-14 09:23:20+00:00,Nice food& nice service for durga,2025-08,33,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-10-19 09:20:31+00:00,Nice service by durga,2025-10,42,POSITIVE,['SERVICE'],9
+3,2025-05-11 06:22:41+00:00,Poor ambience due to AC non function.. felt like standing in roadside shop.,2025-05,19,NEGATIVE,"['AMBIENCE', 'INFRASTRUCTURE']",6
+5,2025-06-07 08:08:03+00:00,Nice service and neat ambiance,2025-06,23,POSITIVE,['SERVICE'],8
+5,2025-11-23 15:50:12+00:00,"Taste of the food is very nice ,the chicken burger is very nice",2025-11,47,POSITIVE,['FOOD_QUALITY'],15
+5,2025-03-31 09:56:50+00:00,Nice place to visit and good service bybtheir team thank you venkatesh for your service,2025-03,14,POSITIVE,"['SERVICE', 'INFRASTRUCTURE']",9
+5,2025-07-14 11:12:12+00:00,Good service in dinning by durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-04-15 15:07:39+00:00,"Had a lovely time at McDonald's!  Simple, clean, and welcoming vibes. Big thanks to Abilesh for the great service and warm smile!",2025-04,16,POSITIVE,"['SERVICE', 'HYGIENE', 'WAIT_TIME']",15
+5,2025-06-19 06:29:01+00:00,"Mds Good service
+Mr chanru",2025-06,25,POSITIVE,['SERVICE'],6
+5,2025-08-14 09:46:12+00:00,Nice srvice for durga💯💯💯💯,2025-08,33,POSITIVE,['GENERAL'],9
+5,2025-07-21 07:47:51+00:00,Nice good service for durga,2025-07,30,POSITIVE,['SERVICE'],7
+4,2025-05-15 03:33:51+00:00,Offers are good and foods are very good and service also very good and the ambiance i loved that it attracts more peoples definitely,2025-05,20,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'INFRASTRUCTURE']",3
+1,2025-07-11 06:12:19+00:00,Very worst chicken taste and its not chicken only for cornflower,2025-07,28,NEGATIVE,['FOOD_QUALITY'],6
+3,2025-04-15 18:39:18+00:00,Crowdy... Delivery getting little bit late .,2025-04,16,NEUTRAL,['DELIVERY'],18
+5,2025-08-12 07:33:13+00:00,Nice service durga mam,2025-08,33,POSITIVE,['SERVICE'],7
+5,2025-07-15 10:03:54+00:00,Service by Durga is very nice,2025-07,29,POSITIVE,['SERVICE'],10
+5,2025-05-15 11:29:00+00:00,Good approach by anu and their team .nice work thank you,2025-05,20,POSITIVE,['INFRASTRUCTURE'],11
+5,2025-05-15 05:42:54+00:00,Good atmosphere and good hospitality and it was very friendly staff sowmiya,2025-05,20,POSITIVE,"['SERVICE', 'AMBIENCE', 'STAFF']",5
+5,2025-04-25 07:13:30+00:00,"Finally happy that mcd is in Madurai and happy with the service. Special thanks to Mrs. Sowmiya, for her kind approach.",2025-04,17,POSITIVE,"['SERVICE', 'INFRASTRUCTURE']",7
+5,2025-10-19 10:06:40+00:00,Good service by durga,2025-10,42,POSITIVE,['SERVICE'],10
+5,2025-10-10 08:47:39+00:00,Super food & super service for durga,2025-10,41,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-05-01 10:31:05+00:00,Good service and good atmosphere by sowmiya,2025-05,18,POSITIVE,"['SERVICE', 'AMBIENCE']",10
+5,2025-03-31 16:10:57+00:00,"Good neat and clean ambiance
+Service is good special mention order taker
+kaviyan 😇",2025-03,14,POSITIVE,"['SERVICE', 'HYGIENE']",16
+5,2025-06-19 06:26:30+00:00,"MDS IS GOOD SERVICE
+Mr. Chandru",2025-06,25,POSITIVE,['SERVICE'],6
+5,2025-04-14 10:07:57+00:00,"Very tasty and delicious Foods, Very satisfied Service. So thankful service done sowmiya.",2025-04,16,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-11-22 14:18:56+00:00,Eugine doss good and smile 😊,2025-11,47,POSITIVE,['GENERAL'],14
+3,2025-05-16 03:36:19+00:00,On a normal Saturday night they didn't serve chicken and my burger was deformed and spilled everywhere upon arrival,2025-05,20,NEUTRAL,['FOOD_QUALITY'],3
+5,2025-05-20 09:50:41+00:00,Nice service & caring for durga,2025-05,21,POSITIVE,"['SERVICE', 'PARKING']",9
+3,2025-07-14 06:51:12+00:00,Good ambience...nice service and tasty,2025-07,29,POSITIVE,"['SERVICE', 'AMBIENCE']",6
+5,2025-09-06 10:23:14+00:00,Nice food service for durga,2025-09,36,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-09-12 10:28:04+00:00,Excellent service for  durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-05-05 07:42:32+00:00,Good service and good atmosphere guide very well by sowmiya,2025-05,19,POSITIVE,"['SERVICE', 'AMBIENCE']",7
+5,2025-08-14 09:27:59+00:00,Super service for durga,2025-08,33,POSITIVE,['SERVICE'],9
+5,2025-04-08 08:10:12+00:00,"Very nice service and food
+Miss akalya treated as well as a friend",2025-04,15,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-04-19 15:18:27+00:00,Agalya and pradeep was very good. That's was a great hospitality services.,2025-04,16,POSITIVE,['SERVICE'],15
+5,2025-09-18 11:02:53+00:00,Friendly service for durga,2025-09,38,POSITIVE,"['SERVICE', 'STAFF']",11
+1,2025-05-11 09:30:37+00:00,"Crowded at weekend,
+I ordered my drink and had to wait 1 hour to get the same at table .. poor service",2025-05,19,NEGATIVE,"['SERVICE', 'WAIT_TIME', 'INFRASTRUCTURE']",9
+5,2025-05-12 07:25:34+00:00,Good service in durga jel sowmi,2025-05,20,POSITIVE,['SERVICE'],7
+5,2025-10-10 10:56:08+00:00,Excellent service for durga,2025-10,41,POSITIVE,['SERVICE'],10
+5,2025-06-14 11:23:46+00:00,Good  excellent service for durga,2025-06,24,POSITIVE,['SERVICE'],11
+5,2025-05-16 06:23:37+00:00,"Name :Somiya
+Everything is good.The quantity wise food quality is very well",2025-05,20,POSITIVE,['FOOD_QUALITY'],6
+5,2025-03-31 17:20:29+00:00,We had a great experience. I was pleased with the service of Mr Kaviyan,2025-03,14,POSITIVE,['SERVICE'],17
+5,2025-06-08 10:44:47+00:00,Good excellent service for durga,2025-06,23,POSITIVE,['SERVICE'],10
+5,2025-10-11 09:36:54+00:00,Excellent services by durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-06-20 09:47:32+00:00,The food was nice! Good hospitality,2025-06,25,POSITIVE,['FOOD_QUALITY'],9
+5,2025-04-11 07:30:29+00:00,"Phenomenal experience! The customer service was really really great, and the food was delicious!",2025-04,15,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+1,2025-08-18 18:57:32+00:00,Waste burger local shop mathiri iruku it’s was dustbin,2025-08,34,NEGATIVE,['FOOD_QUALITY'],18
+5,2025-10-19 10:37:18+00:00,Good food service by durga,2025-10,42,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-09-07 15:49:22+00:00,Nice taste with reasonable price,2025-09,36,POSITIVE,"['FOOD_QUALITY', 'PRICING']",15
+5,2025-11-21 12:27:10+00:00,"McDonald's  food quality 👌
+Customer service 👌",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",12
+5,2025-04-19 07:07:09+00:00,Good atmosphere and customer so nice smile face especially sowmiya,2025-04,16,POSITIVE,"['AMBIENCE', 'INFRASTRUCTURE']",7
+5,2025-11-19 16:13:41+00:00,French fries & strawberry sundae spicy chicken Burger,2025-11,47,POSITIVE,['FOOD_QUALITY'],16
+5,2025-04-12 14:04:44+00:00,Akalya and pradeep kumar friendly behave well whith others will be very good.,2025-04,15,POSITIVE,['STAFF'],14
+5,2025-06-13 06:46:17+00:00,"Excellent service, thanks to Durga",2025-06,24,POSITIVE,['SERVICE'],6
+1,2025-05-12 07:27:18+00:00,Good service durga jel sowmi,2025-05,20,NEUTRAL,['SERVICE'],7
+5,2025-10-14 11:24:19+00:00,Friendly service for durga,2025-10,42,POSITIVE,"['SERVICE', 'STAFF']",11
+5,2025-08-25 11:23:05+00:00,Good service for durga,2025-08,35,POSITIVE,['SERVICE'],11
+5,2025-05-14 07:44:52+00:00,Nice ambiance good service in quick time,2025-05,20,POSITIVE,"['SERVICE', 'WAIT_TIME']",7
+5,2025-08-05 06:45:30+00:00,Good service for durga,2025-08,32,POSITIVE,['SERVICE'],6
+5,2025-03-31 06:24:42+00:00,"Good service,akalya and sowmia did a very nice job",2025-03,14,POSITIVE,['SERVICE'],6
+5,2025-03-31 14:35:54+00:00,"Good service was done by Mr.Venkatesh, Mr.Ramar and Mr.Abilesh",2025-03,14,POSITIVE,['SERVICE'],14
+5,2025-04-14 10:18:49+00:00,"Very delicious Foods, best service . Sowmiya good customer service and thankful...",2025-04,16,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-05-15 10:58:07+00:00,"Anu
+Amazing service
+Food was rlly great",2025-05,20,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-07-20 10:28:49+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],10
+5,2025-11-22 05:41:49+00:00,"Food quality super
+Customer service super
+McDonald's cleaning food code super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'HYGIENE']",5
+5,2025-05-02 01:53:04+00:00,Nice ambience and friendly staff Prince bro was very approachable and friendly,2025-05,18,POSITIVE,"['SERVICE', 'AMBIENCE', 'STAFF', 'INFRASTRUCTURE']",1
+5,2025-04-19 06:11:54+00:00,We had good dining experience and the service was done good by Sowmiya mam,2025-04,16,POSITIVE,['SERVICE'],6
+5,2025-06-08 11:15:07+00:00,Nice fast timing service for durga,2025-06,23,POSITIVE,"['SERVICE', 'WAIT_TIME']",11
+5,2025-06-16 12:05:41+00:00,Good atmosphere and good service friendly staff sowmiya,2025-06,25,POSITIVE,"['SERVICE', 'AMBIENCE', 'STAFF']",12
+5,2025-05-26 09:42:56+00:00,Anu girl give nice service ✨,2025-05,22,POSITIVE,['SERVICE'],9
+5,2025-03-30 12:06:33+00:00,"Best food and good hospitality.
+Good customer service by the staff Akalya",2025-03,13,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF']",12
+5,2025-11-06 10:44:53+00:00,It's so good delicious,2025-11,45,POSITIVE,['FOOD_QUALITY'],10
+5,2025-05-19 06:43:43+00:00,Good service for durga anu,2025-05,21,POSITIVE,['SERVICE'],6
+5,2025-03-31 06:13:00+00:00,"Good service , akalya did a very nice job 👍🏽",2025-03,14,POSITIVE,['SERVICE'],6
+1,2025-04-23 11:10:12+00:00,"Worst service & staff behaviour, and food not worth for money at the same time KFC is better",2025-04,17,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'PRICING', 'STAFF', 'WAIT_TIME']",11
+5,2025-05-14 06:58:07+00:00,Good hospitality and good atmosphere very good service refai,2025-05,20,POSITIVE,"['SERVICE', 'AMBIENCE']",6
+5,2025-06-19 06:22:02+00:00,"MDS for good service
+Mr. Chandru",2025-06,25,POSITIVE,['SERVICE'],6
+5,2025-07-11 11:19:28+00:00,"Good food, good service and carrying employees",2025-07,28,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF', 'PARKING']",11
+5,2025-06-18 10:28:18+00:00,Prince was very kind and service was good,2025-06,25,POSITIVE,['SERVICE'],10
+5,2025-05-28 14:43:10+00:00,"Food. Is amazing 😍. Service was marvelous 👍🏻
+By prince",2025-05,22,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",14
+5,2025-04-30 09:55:56+00:00,The food and Ambiance is great. Sowmiya took care of the customers well,2025-04,18,POSITIVE,"['FOOD_QUALITY', 'PARKING']",9
+5,2025-04-13 12:57:41+00:00,Akalya akka and pradeep Anna treated us so friendly and they are serving super,2025-04,15,POSITIVE,['STAFF'],12
+5,2025-04-21 06:47:13+00:00,Customer service very nice...... Durga sis very nice ...,2025-04,17,POSITIVE,['SERVICE'],6
+5,2025-03-31 16:25:08+00:00,Food good ... quality good.service excellent kaviyan T quick responsible..,2025-03,14,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME']",16
+5,2025-07-06 06:55:13+00:00,Good service atmosphere for durga,2025-07,27,POSITIVE,"['SERVICE', 'AMBIENCE']",6
+3,2025-06-23 14:26:18+00:00,Costly taste ok less quantity,2025-06,26,NEUTRAL,"['FOOD_QUALITY', 'PRICING']",14
+5,2025-07-11 11:17:13+00:00,Good service and friendly staff sowmiya,2025-07,28,POSITIVE,"['SERVICE', 'STAFF']",11
+5,2025-04-05 08:38:40+00:00,"Thanks to Ms.Akalyan who was helping us for order, we successfully had our meal. Thanks a lot!",2025-04,14,POSITIVE,['PARKING'],8
+5,2025-04-19 15:20:37+00:00,It was good food and service. Thanks to agalya and pradip,2025-04,16,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",15
+5,2025-05-15 07:03:29+00:00,Service by Sowmiya was good and ambience is nice enough,2025-05,20,POSITIVE,"['SERVICE', 'AMBIENCE']",7
+5,2025-07-12 12:06:12+00:00,We had best experience in MC'D,2025-07,28,POSITIVE,['GENERAL'],12
+5,2025-05-10 10:27:01+00:00,It was very helpful and friendly service sowmiya,2025-05,19,POSITIVE,"['SERVICE', 'STAFF']",10
+1,2025-11-02 04:11:40+00:00,No ac till 9 41 am,2025-11,44,NEGATIVE,['INFRASTRUCTURE'],4
+5,2025-08-09 11:21:14+00:00,Good & nice service for durga,2025-08,32,POSITIVE,['SERVICE'],11
+1,2025-04-01 04:35:45+00:00,Worst taste money waste food is unhealthy not hygiene kfc 1000 times better than this don't visit here,2025-04,14,NEGATIVE,"['FOOD_QUALITY', 'PRICING', 'HYGIENE', 'WAIT_TIME']",4
+5,2025-02-20 09:27:10+00:00,The most loved food and brand once upon a time with my besties... Still I'm loving it....Welcome to Madurai!!,2025-02,8,POSITIVE,"['FOOD_QUALITY', 'WAIT_TIME']",9
+5,2025-06-07 07:00:45+00:00,It was very nice service by riati,2025-06,23,POSITIVE,['SERVICE'],7
+5,2025-07-09 10:33:50+00:00,Very good staff and friendly,2025-07,28,POSITIVE,"['SERVICE', 'STAFF']",10
+2,2025-04-26 11:20:34+00:00,Taste not good as in bangalore and mumbai bun and patty is not that much good in madurai branch need to improve taste,2025-04,17,NEUTRAL,['FOOD_QUALITY'],11
+5,2025-04-02 15:51:15+00:00,@Akalya thanks a tonne fr the wonderful experience and made our visit at ease highly appreciated,2025-04,14,POSITIVE,['GENERAL'],15
+5,2025-07-04 11:07:43+00:00,Good 👍😊 and I love madurai mc Donald,2025-07,27,POSITIVE,['GENERAL'],11
+1,2025-10-04 16:06:58+00:00,Worst chicken fried and waste of money,2025-10,40,NEGATIVE,"['FOOD_QUALITY', 'PRICING']",16
+3,2025-06-21 19:22:47+00:00,Food not tasty / delay in food / crowded and no place to sit,2025-06,25,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME', 'INFRASTRUCTURE']",19
+5,2025-05-10 10:25:46+00:00,Had great food experience. @sowmya,2025-05,19,POSITIVE,['FOOD_QUALITY'],10
+5,2025-06-16 12:06:04+00:00,Good service and help full,2025-06,25,POSITIVE,['SERVICE'],12
+5,2025-05-19 07:00:44+00:00,Good service for durga sowmi,2025-05,21,POSITIVE,['SERVICE'],7
+5,2025-04-12 10:21:53+00:00,"Akalya sister service was good, so visit mcdonald explore the new kind of foods 🔥⚡",2025-04,15,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-04-20 07:54:54+00:00,Good service nice places excellent guide sowmiya mam,2025-04,16,POSITIVE,"['SERVICE', 'INFRASTRUCTURE']",7
+5,2025-03-31 07:27:34+00:00,SOK SERVICE was gud . I was pleased with ms. Akalya humble service,2025-03,14,POSITIVE,['SERVICE'],7
+5,2025-06-20 11:29:26+00:00,Service done by Joel was excellent 💯,2025-06,25,POSITIVE,['SERVICE'],11
+5,2025-09-12 10:32:46+00:00,Super& care service for durga,2025-09,37,POSITIVE,"['SERVICE', 'PARKING']",10
+5,2025-08-11 08:20:18+00:00,Good atmosphere & good service for durga,2025-08,33,POSITIVE,"['SERVICE', 'AMBIENCE']",8
+5,2025-04-30 10:22:29+00:00,Mds service by chandru was too good and I appreciate bro thank you,2025-04,18,POSITIVE,['SERVICE'],10
+5,2025-05-03 09:43:13+00:00,Sowmya super service and good hospitality,2025-05,18,POSITIVE,['SERVICE'],9
+5,2025-10-19 06:34:44+00:00,Friendly service by durgs,2025-10,42,POSITIVE,"['SERVICE', 'STAFF']",6
+5,2025-06-20 10:11:15+00:00,Food served fast and taste good,2025-06,25,POSITIVE,"['FOOD_QUALITY', 'WAIT_TIME']",10
+5,2025-06-17 02:17:33+00:00,Good service for durga,2025-06,25,POSITIVE,['SERVICE'],2
+1,2025-04-17 15:26:34+00:00,"Worst experience, They took all the orders but unable to deliver even after an hour 😔",2025-04,16,NEGATIVE,['WAIT_TIME'],15
+5,2025-05-29 12:28:46+00:00,"Excellent work... Good job
+By prince",2025-05,22,POSITIVE,['GENERAL'],12
+5,2025-06-08 10:28:55+00:00,Nice servicefor durga,2025-06,23,POSITIVE,['SERVICE'],10
+5,2025-04-13 15:34:09+00:00,Akalya and pradeep Kumar helping a service as to good,2025-04,15,POSITIVE,['SERVICE'],15
+5,2025-07-12 12:09:23+00:00,"Love it the service
+Prince good",2025-07,28,POSITIVE,['SERVICE'],12
+5,2025-06-13 06:46:51+00:00,Excellent service for durga,2025-06,24,POSITIVE,['SERVICE'],6
+5,2025-05-15 07:38:47+00:00,It was very good service sowmiya,2025-05,20,POSITIVE,['SERVICE'],7
+5,2025-04-01 11:42:43+00:00,"SOK Guide AKALYA A & SIVA BHARATHI
+Very helpful, behaved",2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-05-23 06:50:51+00:00,Durga Good Service Excellent,2025-05,21,POSITIVE,['SERVICE'],6
+5,2025-04-11 07:19:26+00:00,Best experience at McDonald’s ever,2025-04,15,POSITIVE,['GENERAL'],7
+5,2025-07-15 08:13:30+00:00,Super excellent service for Durga,2025-07,29,POSITIVE,['SERVICE'],8
+5,2025-05-12 06:56:36+00:00,Good service and good hospitality,2025-05,20,POSITIVE,['SERVICE'],6
+5,2025-07-04 11:05:28+00:00,Good service provided,2025-07,27,POSITIVE,['SERVICE'],11
+5,2025-06-13 06:42:16+00:00,Nice service for durga,2025-06,24,POSITIVE,['SERVICE'],6
+5,2025-08-09 11:25:07+00:00,Good service 👍 👌 👏,2025-08,32,POSITIVE,['SERVICE'],11
+5,2025-05-04 07:14:11+00:00,Good hospitality and good service பய sowmiya,2025-05,18,POSITIVE,['SERVICE'],7
+5,2025-04-03 08:43:21+00:00,Akalya mam guide us book order she is very kind and supportive,2025-04,14,POSITIVE,['GENERAL'],8
+5,2025-03-31 09:26:11+00:00,Akalya guide us to select food  and help us to pick the food  good service and atmosphere,2025-03,14,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE']",9
+4,2025-06-18 16:15:13+00:00,Food was good and amount is high,2025-06,25,POSITIVE,['FOOD_QUALITY'],16
+5,2025-04-01 14:05:20+00:00,Akalya sok guide very helpful  and friendly behavior good,2025-04,14,POSITIVE,['STAFF'],14
+5,2025-10-19 10:32:25+00:00,Super service by durga,2025-10,42,POSITIVE,['SERVICE'],10
+1,2025-05-22 17:18:25+00:00,Very worst perapareation  ! Please dont order on online,2025-05,21,NEGATIVE,['DELIVERY'],17
+5,2025-04-02 10:35:56+00:00,"Welcome to Madurai,
+This is the first outlet and opened 2 to 3 days back at Madurai, as usual  all varieties available here, really McCafé worth here 🤤😍.",2025-04,14,POSITIVE,"['PRICING', 'INFRASTRUCTURE']",10
+5,2025-04-03 08:43:05+00:00,Excellent food I really loved it thanks a ton and waiting to taste again,2025-04,14,POSITIVE,"['FOOD_QUALITY', 'WAIT_TIME']",8
+5,2025-06-19 06:17:39+00:00,Good service for vijay,2025-06,25,POSITIVE,['SERVICE'],6
+5,2025-06-11 07:25:28+00:00,Good service excellent for durga,2025-06,24,POSITIVE,['SERVICE'],7
+5,2025-09-13 10:57:13+00:00,Nice caring for durga,2025-09,37,POSITIVE,['PARKING'],10
+5,2025-04-02 09:44:05+00:00,Good service by l yogesh and venkatesh,2025-04,14,POSITIVE,['SERVICE'],9
+3,2025-09-13 12:28:48+00:00,Durga assisted us well,2025-09,37,NEUTRAL,['GENERAL'],12
+5,2025-04-19 07:57:54+00:00,Good Service by Akalya. Thank you,2025-04,16,POSITIVE,['SERVICE'],7
+4,2025-04-30 15:50:23+00:00,Nice service and the food is good,2025-04,18,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",15
+5,2025-08-16 14:25:27+00:00,Kaviyan  serving is very good,2025-08,33,POSITIVE,['GENERAL'],14
+5,2025-07-21 08:41:59+00:00,Nice place for family and friends,2025-07,30,POSITIVE,['INFRASTRUCTURE'],8
+1,2025-04-18 14:51:47+00:00,"They couldn't handle the orders.
+
+Ordered and waited for almost an hour. I'm still waiting. Not a good experience personally.",2025-04,16,NEGATIVE,['WAIT_TIME'],14
+5,2025-10-19 06:33:21+00:00,Nice service by durga,2025-10,42,POSITIVE,['SERVICE'],6
+5,2025-06-11 07:05:38+00:00,Nice & excellent service for durga,2025-06,24,POSITIVE,['SERVICE'],7
+5,2025-06-02 11:12:59+00:00,"Good service for Durga, Joel",2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-04-05 16:55:41+00:00,One of my best expence madurai welcomes u guysss thanks fr the effort,2025-04,14,POSITIVE,['GENERAL'],16
+5,2025-07-17 05:54:14+00:00,Nice ambition and friendly employee,2025-07,29,POSITIVE,"['SERVICE', 'STAFF']",5
+5,2025-03-30 12:35:27+00:00,Best Burgers i have eaten in madurai and kind behaviour by staff especially MS.Akalya A,2025-03,13,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF']",12
+5,2025-04-19 15:20:27+00:00,"agalya - the service was good
+pradeep - his hospitality was good",2025-04,16,POSITIVE,['SERVICE'],15
+5,2025-05-29 12:28:28+00:00,"Nice people....fine food
+By prince",2025-05,22,POSITIVE,['FOOD_QUALITY'],12
+5,2025-08-10 11:16:47+00:00,Nice excellent service for durga,2025-08,32,POSITIVE,['SERVICE'],11
+1,2025-06-29 08:55:43+00:00,Need to wait for more time makes hurt,2025-06,26,NEGATIVE,['WAIT_TIME'],8
+5,2025-07-12 12:07:42+00:00,Good service by prince,2025-07,28,POSITIVE,['SERVICE'],12
+5,2025-04-14 13:56:18+00:00,Akalya and pradeep service was too good,2025-04,16,POSITIVE,['SERVICE'],13
+5,2025-10-11 09:35:04+00:00,Nice services by durga,2025-10,41,POSITIVE,['SERVICE'],9
+3,2025-09-05 15:26:33+00:00,French fries are way more costly,2025-09,36,NEUTRAL,"['FOOD_QUALITY', 'PRICING']",15
+5,2025-03-31 07:35:08+00:00,Sok  service good akalya doing good,2025-03,14,POSITIVE,['SERVICE'],7
+5,2025-04-10 15:08:43+00:00,Akalya A  akka had a friendly and patient character.,2025-04,15,POSITIVE,"['STAFF', 'INFRASTRUCTURE']",15
+5,2025-08-10 06:31:08+00:00,Fantastic service and food,2025-08,32,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+4,2025-11-19 03:42:07+00:00,Nice place to chill,2025-11,47,POSITIVE,['INFRASTRUCTURE'],3
+5,2025-05-14 09:00:45+00:00,Good service durga,2025-05,20,POSITIVE,['SERVICE'],9
+2,2025-04-10 01:37:47+00:00,"Waited among the heavy crowd and got burger and fried chicken.. burger was okay , regretted fried chicken.",2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'WAIT_TIME']",1
+5,2025-04-12 11:04:17+00:00,"Akalya good hospitality, service was nice...",2025-04,15,POSITIVE,['SERVICE'],11
+1,2025-05-06 04:32:33+00:00,Good service by sowmiya and good hospitality,2025-05,19,NEUTRAL,['SERVICE'],4
+5,2025-03-30 12:27:46+00:00,Nice Taste and kind behaviour by staffs especially by Mrs . Akalya A,2025-03,13,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'STAFF']",12
+5,2025-11-14 08:36:44+00:00,Nice service for durga,2025-11,46,POSITIVE,['SERVICE'],8
+5,2025-03-30 07:12:10+00:00,It was a very nice experience.staff were very cordial and helpful.thanks,2025-03,13,POSITIVE,"['SERVICE', 'STAFF']",7
+5,2025-03-31 13:05:02+00:00,Enjoyed the meal in McDonalds and awesome service by SOK akalya,2025-03,14,POSITIVE,['SERVICE'],13
+5,2025-05-14 06:14:27+00:00,Sowmya made a pleasant and cheerful service,2025-05,20,POSITIVE,['SERVICE'],6
+5,2025-06-02 11:18:50+00:00,Nice service for durga,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-08-14 09:21:57+00:00,Super service for durga,2025-08,33,POSITIVE,['SERVICE'],9
+5,2025-06-18 10:34:17+00:00,Good food and good sarvice,2025-06,25,POSITIVE,['FOOD_QUALITY'],10
+5,2025-05-14 06:56:34+00:00,Good service jel sowmi & durga,2025-05,20,POSITIVE,['SERVICE'],6
+1,2025-05-20 07:24:15+00:00,Try avoid these food junctions and start visiting traditional places,2025-05,21,NEGATIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",7
+1,2025-04-20 15:47:23+00:00,Bad customer service and every order takes  90 minutes delay and fries are rotten .,2025-04,16,NEGATIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME']",15
+5,2025-06-18 10:28:12+00:00,Excellent service prince,2025-06,25,POSITIVE,['SERVICE'],10
+5,2025-09-13 10:32:51+00:00,Excellent service by durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-11-22 07:53:52+00:00,"Food quality super
+Customer service super( Eswari)",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-05-29 12:29:45+00:00,"Good help from the working people
+By prince",2025-05,22,POSITIVE,['GENERAL'],12
+5,2025-05-29 12:23:32+00:00,"Nice food nice place nice people
+By Prince",2025-05,22,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",12
+5,2025-09-21 11:09:52+00:00,Nice service for durga,2025-09,38,POSITIVE,['SERVICE'],11
+5,2025-05-19 09:36:50+00:00,Good service for durga,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-05-19 09:34:35+00:00,Good service for durga,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-05-19 09:33:31+00:00,Good service for durga,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-04-02 11:09:05+00:00,The service was very good and staffs are very  friendly,2025-04,14,POSITIVE,"['SERVICE', 'STAFF']",11
+5,2025-05-19 06:55:16+00:00,Good service for durga,2025-05,21,POSITIVE,['SERVICE'],6
+5,2025-05-28 14:05:21+00:00,Very good experience by prince,2025-05,22,POSITIVE,['GENERAL'],14
+5,2025-06-19 06:28:55+00:00,"MDS is good service
+Mr. Chandru",2025-06,25,POSITIVE,['SERVICE'],6
+5,2025-04-20 08:01:56+00:00,"Sowmiya . c
+She make a best servicer in mc Donald ‘s",2025-04,16,POSITIVE,['SERVICE'],8
+5,2025-05-19 06:36:17+00:00,Good service for durga jel sowmi,2025-05,21,POSITIVE,['SERVICE'],6
+5,2025-03-30 07:04:00+00:00,"Great food as always
+And thanks for great service
+Akalya A",2025-03,13,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-04-28 09:50:44+00:00,Good atmosphere and quick response by sowmiya,2025-04,18,POSITIVE,"['AMBIENCE', 'WAIT_TIME']",9
+5,2025-05-21 09:47:17+00:00,Nice service for durga,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-04-01 14:20:42+00:00,Unlike other fastfood restaurants the bun was fresh and the overall burger was great 👍.,2025-04,14,POSITIVE,"['FOOD_QUALITY', 'WAIT_TIME']",14
+5,2025-04-02 09:37:08+00:00,Good service by ramar and venkat,2025-04,14,POSITIVE,['SERVICE'],9
+5,2025-04-28 06:41:13+00:00,Sowmiya good services quick response,2025-04,18,POSITIVE,"['SERVICE', 'WAIT_TIME']",6
+5,2025-05-20 09:52:09+00:00,Nice service for durga,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-05-20 08:46:08+00:00,Nice service for durga,2025-05,21,POSITIVE,['SERVICE'],8
+5,2025-10-10 09:11:23+00:00,Excellent service for durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-04-05 08:02:11+00:00,Great ambience and Akalya was helpful with self-service,2025-04,14,POSITIVE,"['SERVICE', 'AMBIENCE']",8
+5,2025-04-21 06:52:20+00:00,Sowmiya as an attender. The service was good and clean,2025-04,17,POSITIVE,"['SERVICE', 'HYGIENE']",6
+5,2025-04-08 08:09:22+00:00,"Good service and good approach
+AKALYA A",2025-04,15,POSITIVE,"['SERVICE', 'INFRASTRUCTURE']",8
+5,2025-10-11 09:32:35+00:00,Friendly service for durga,2025-10,41,POSITIVE,"['SERVICE', 'STAFF']",9
+5,2025-09-24 10:41:36+00:00,Good service for durga,2025-09,39,POSITIVE,['SERVICE'],10
+5,2025-05-14 08:59:10+00:00,Good service for durga,2025-05,20,POSITIVE,['SERVICE'],8
+2,2025-03-29 09:20:21+00:00,The shop opens only tomorrow. Why do i see 15 reviews already 😂,2025-03,13,NEGATIVE,['GENERAL'],9
+5,2025-05-09 10:45:15+00:00,"Good service
+Love it the service by prince",2025-05,19,POSITIVE,['SERVICE'],10
+5,2025-05-02 15:29:34+00:00,Good service... By prince,2025-05,18,POSITIVE,['SERVICE'],15
+5,2025-05-24 12:18:21+00:00,Anu good service,2025-05,21,POSITIVE,['SERVICE'],12
+5,2025-05-22 07:55:28+00:00,Nice service for durga,2025-05,21,POSITIVE,['SERVICE'],7
+4,2025-03-30 08:01:41+00:00,Akalya mam good service tnkuu,2025-03,13,POSITIVE,['SERVICE'],8
+5,2025-05-16 06:21:22+00:00,Good service for Durga,2025-05,20,POSITIVE,['SERVICE'],6
+5,2025-03-31 09:55:46+00:00,Nice service by venkatesh and petchiammal,2025-03,14,POSITIVE,['SERVICE'],9
+5,2025-05-14 09:02:03+00:00,good service for durga,2025-05,20,POSITIVE,['SERVICE'],9
+5,2025-04-30 05:09:49+00:00,Good response and delicious food by sowmiya,2025-04,18,POSITIVE,['FOOD_QUALITY'],5
+5,2025-04-20 08:07:29+00:00,Sowmiya smiley face guide very well good hospitallity,2025-04,16,POSITIVE,['INFRASTRUCTURE'],8
+5,2025-11-22 07:52:20+00:00,"Food quality super
+Customer service super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-05-07 10:46:06+00:00,Sok good in Durga devi,2025-05,19,POSITIVE,['GENERAL'],10
+5,2025-04-30 11:01:29+00:00,Good guiness and good job sowmiya mam,2025-04,18,POSITIVE,['GENERAL'],11
+5,2025-03-31 13:09:32+00:00,"Atmosphere is good,quality food, friendly staff specially sowmiya",2025-03,14,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE', 'STAFF']",13
+5,2025-07-19 11:17:53+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-04-12 08:26:11+00:00,Good take care by venkatesh and arun,2025-04,15,POSITIVE,['PARKING'],8
+5,2025-04-01 12:01:59+00:00,The food was great and flavourful. Mc Donald at mdu's ambience is great.,2025-04,14,POSITIVE,"['FOOD_QUALITY', 'AMBIENCE']",12
+1,2025-01-24 16:28:42+00:00,At least make Google live once it's open not before that....I just travel 3hr for this store.,2025-01,4,NEGATIVE,['GENERAL'],16
+5,2025-05-10 06:44:52+00:00,Sowmiya good service and good atmosphere,2025-05,19,POSITIVE,"['SERVICE', 'AMBIENCE']",6
+5,2025-04-17 13:36:33+00:00,"Well guided to take order in kiosk
+Akalya thanks for the support",2025-04,16,POSITIVE,['GENERAL'],13
+5,2025-11-22 05:39:36+00:00,Customer service super food quality super,2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",5
+1,2025-05-28 12:20:21+00:00,Excellent explain menu to priya,2025-05,22,NEUTRAL,['GENERAL'],12
+5,2025-03-30 07:36:08+00:00,Excellent service Nice hospitality,2025-03,13,POSITIVE,['SERVICE'],7
+5,2025-03-11 09:11:27+00:00,Good service 👍🏻. Party hall is very very good,2025-03,11,POSITIVE,['SERVICE'],9
+5,2025-05-03 05:56:56+00:00,Sowmiya very good service,2025-05,18,POSITIVE,['SERVICE'],5
+5,2025-07-07 07:48:23+00:00,Spacious place to dine in for burger 🍔,2025-07,28,POSITIVE,"['FOOD_QUALITY', 'INFRASTRUCTURE']",7
+5,2025-04-12 07:30:45+00:00,Sowmya Good Service Very Kind Good Greetings,2025-04,15,POSITIVE,['SERVICE'],7
+5,2025-06-21 13:34:39+00:00,Neat and good ambiance,2025-06,25,POSITIVE,['GENERAL'],13
+5,2025-05-03 06:02:17+00:00,"Excellent service ✨
+Sowmiya",2025-05,18,POSITIVE,['SERVICE'],6
+5,2025-09-04 11:51:46+00:00,Good service,2025-09,36,POSITIVE,['SERVICE'],11
+5,2025-04-27 06:43:58+00:00,Sowmiya Good service and neat presentation,2025-04,17,POSITIVE,['SERVICE'],6
+5,2025-06-14 11:26:23+00:00,Good service for durga,2025-06,24,POSITIVE,['SERVICE'],11
+5,2025-05-04 06:39:47+00:00,Sowmiya sok guide very well,2025-05,18,POSITIVE,['GENERAL'],6
+5,2025-05-29 12:22:06+00:00,"Love it the service
+Good food by prince",2025-05,22,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",12
+5,2025-05-12 09:57:32+00:00,Good service sowmiya,2025-05,20,POSITIVE,['SERVICE'],9
+5,2025-04-19 07:14:25+00:00,Good service provide to sowmiya,2025-04,16,POSITIVE,['SERVICE'],7
+5,2025-04-12 08:25:22+00:00,Good hospitality by arun and venkatesh,2025-04,15,POSITIVE,['GENERAL'],8
+1,2025-11-02 04:13:08+00:00,Very bad,2025-11,44,NEGATIVE,['GENERAL'],4
+5,2025-05-09 10:47:02+00:00,"Love it the best service
+Prince",2025-05,19,POSITIVE,['SERVICE'],10
+5,2025-08-10 11:26:55+00:00,Good service,2025-08,32,POSITIVE,['SERVICE'],11
+5,2025-06-08 11:12:02+00:00,Excellent service for durga,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-04-28 10:12:57+00:00,Good atmosphere and quick response,2025-04,18,POSITIVE,"['AMBIENCE', 'WAIT_TIME']",10
+5,2025-05-19 09:39:53+00:00,Good service for a ex M,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-06-11 07:04:07+00:00,Nice service for durga,2025-06,24,POSITIVE,['SERVICE'],7
+5,2025-05-26 13:23:36+00:00,Good explain menu to priya,2025-05,22,POSITIVE,['GENERAL'],13
+5,2025-05-06 07:07:39+00:00,Good service sowmiya,2025-05,19,POSITIVE,['SERVICE'],7
+5,2025-05-13 12:12:30+00:00,Great food and neat ambiance,2025-05,20,POSITIVE,['FOOD_QUALITY'],12
+1,2025-04-13 17:25:49+00:00,"Worst place
+Un healthy food
+Waste of money",2025-04,15,NEGATIVE,"['FOOD_QUALITY', 'PRICING', 'INFRASTRUCTURE']",17
+5,2025-06-19 06:33:53+00:00,MDS Good,2025-06,25,POSITIVE,['GENERAL'],6
+5,2025-10-11 09:47:43+00:00,Super service by durga,2025-10,41,POSITIVE,['SERVICE'],9
+4,2025-07-07 05:56:10+00:00,Entrance needs to be improved.,2025-07,28,POSITIVE,['GENERAL'],5
+5,2025-09-11 09:34:43+00:00,Nice food & nice service for durga,2025-09,37,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-09-12 10:26:14+00:00,Super service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-07-20 10:07:25+00:00,Good service,2025-07,29,POSITIVE,['SERVICE'],10
+5,2025-03-31 16:01:06+00:00,"Sok. Guide akalya well helpful, well job",2025-03,14,POSITIVE,['GENERAL'],16
+5,2025-03-31 13:49:38+00:00,Siva Bharathi service is good 👍🏻👏🏻,2025-03,14,POSITIVE,['SERVICE'],13
+5,2025-04-19 07:57:47+00:00,"Ms Soumya, did an excellent service",2025-04,16,POSITIVE,['SERVICE'],7
+5,2025-10-11 09:42:35+00:00,Super service for durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-03-31 08:32:07+00:00,"I'm loving It ,, Services are A-star",2025-03,14,POSITIVE,['SERVICE'],8
+5,2025-07-03 11:41:39+00:00,Foods all are nice 😊,2025-07,27,POSITIVE,['FOOD_QUALITY'],11
+5,2025-10-14 11:25:02+00:00,Nice service by durga,2025-10,42,POSITIVE,['SERVICE'],11
+5,2025-02-13 10:27:21+00:00,Food and service very super 💯,2025-02,7,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-04-13 09:14:05+00:00,"Akalya
+She was very kind and respectful",2025-04,15,POSITIVE,['GENERAL'],9
+4,2025-03-30 06:53:36+00:00,Good service for akalya. A,2025-03,13,POSITIVE,['SERVICE'],6
+5,2025-05-24 09:10:43+00:00,Sowmiya good service,2025-05,21,POSITIVE,['SERVICE'],9
+5,2025-07-16 09:35:20+00:00,Nice excellent service for durga,2025-07,29,POSITIVE,['SERVICE'],9
+5,2025-07-20 10:30:25+00:00,Nice excellent service for durga,2025-07,29,POSITIVE,['SERVICE'],10
+1,2025-04-19 16:59:56+00:00,I ordered at 9pm and received my order at 10:10pm,2025-04,16,NEGATIVE,['GENERAL'],16
+5,2025-09-13 10:33:31+00:00,Nice service by durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-06-19 06:13:02+00:00,Good service,2025-06,25,POSITIVE,['SERVICE'],6
+5,2025-07-14 12:33:56+00:00,Very good,2025-07,29,POSITIVE,['GENERAL'],12
+5,2025-11-10 07:38:40+00:00,Nice service for durga,2025-11,46,POSITIVE,['SERVICE'],7
+5,2025-05-02 12:07:09+00:00,Prince did a really great job,2025-05,18,POSITIVE,['GENERAL'],12
+5,2025-03-31 07:52:47+00:00,Nice food and good service,2025-03,14,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-04-23 07:10:10+00:00,Sowmiya good hospitality good services,2025-04,17,POSITIVE,['SERVICE'],7
+5,2025-04-08 07:47:43+00:00,Nice and good service,2025-04,15,POSITIVE,['SERVICE'],7
+5,2025-06-08 10:53:53+00:00,Super service,2025-06,23,POSITIVE,['SERVICE'],10
+5,2025-09-15 10:04:28+00:00,Nice service for durga,2025-09,38,POSITIVE,['SERVICE'],10
+5,2025-09-18 10:11:29+00:00,Nice service for durga,2025-09,38,POSITIVE,['SERVICE'],10
+5,2025-05-20 08:46:35+00:00,Good service for durga,2025-05,21,POSITIVE,['SERVICE'],8
+5,2025-11-23 13:09:24+00:00,"Customer Service super Eswari
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",13
+5,2025-05-06 06:45:15+00:00,Sowmiy godd service,2025-05,19,POSITIVE,['SERVICE'],6
+5,2025-05-13 12:17:42+00:00,Eugine check bank is good 💯😊,2025-05,20,POSITIVE,['GENERAL'],12
+5,2025-04-03 09:36:01+00:00,Akalaya and Ramar both are very helpful for us,2025-04,14,POSITIVE,['GENERAL'],9
+5,2025-08-21 09:45:09+00:00,Good service for durga,2025-08,34,POSITIVE,['SERVICE'],9
+5,2025-09-14 10:19:15+00:00,excellent service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-05-19 06:30:14+00:00,Good service for durga jel sowmi,2025-05,21,POSITIVE,['SERVICE'],6
+5,2025-05-06 07:10:09+00:00,Good hospitality and good atmosphere,2025-05,19,POSITIVE,['AMBIENCE'],7
+5,2025-06-21 13:25:33+00:00,Nice service,2025-06,25,POSITIVE,['SERVICE'],13
+5,2025-04-30 06:00:04+00:00,Good atmosphere good hospitality,2025-04,18,POSITIVE,['AMBIENCE'],6
+5,2025-04-27 05:45:33+00:00,"Sowmiya
+Good service🤍👍🏻",2025-04,17,POSITIVE,['SERVICE'],5
+5,2025-11-22 09:09:55+00:00,"Food fast
+Customer service super Eswari
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'WAIT_TIME']",9
+5,2025-04-14 10:21:01+00:00,"Akalya
+Treated well
+So friendly",2025-04,16,POSITIVE,['STAFF'],10
+5,2025-04-04 09:59:03+00:00,It's so good experience,2025-04,14,POSITIVE,['GENERAL'],9
+5,2025-10-11 09:41:02+00:00,Excellent service by durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-10-10 09:30:52+00:00,Friendly service for durga,2025-10,41,POSITIVE,"['SERVICE', 'STAFF']",9
+5,2025-04-12 08:55:19+00:00,Service was good by Akalya,2025-04,15,POSITIVE,['SERVICE'],8
+5,2025-05-06 07:08:45+00:00,Sowmiya good service,2025-05,19,POSITIVE,['SERVICE'],7
+5,2025-04-30 12:18:22+00:00,"Good service
+Sowmiya",2025-04,18,POSITIVE,['SERVICE'],12
+5,2025-06-20 10:09:33+00:00,Good experience,2025-06,25,POSITIVE,['GENERAL'],10
+5,2025-03-31 13:38:48+00:00,Sivabharathi service is good🙏🏻,2025-03,14,POSITIVE,['SERVICE'],13
+5,2025-11-22 07:50:32+00:00,"Food quality super
+Customer service super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-11-22 07:48:37+00:00,"Food quality super
+Customer service super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-04-13 09:10:13+00:00,Akalya staff was very kindly,2025-04,15,POSITIVE,"['SERVICE', 'STAFF']",9
+5,2025-04-10 06:17:27+00:00,Good service sowmiya,2025-04,15,POSITIVE,['SERVICE'],6
+5,2025-05-05 06:29:36+00:00,Sowmiya good service,2025-05,19,POSITIVE,['SERVICE'],6
+5,2025-07-23 11:24:40+00:00,Nice service for durga,2025-07,30,POSITIVE,['SERVICE'],11
+5,2025-07-24 08:02:08+00:00,Nice atmosphere & good service for durga,2025-07,30,POSITIVE,"['SERVICE', 'AMBIENCE']",8
+5,2025-07-16 09:38:32+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],9
+5,2025-07-24 07:54:32+00:00,Nice service for durga,2025-07,30,POSITIVE,['SERVICE'],7
+4,2025-10-02 11:20:30+00:00,McDonald’s experience,2025-10,40,POSITIVE,['GENERAL'],11
+5,2025-05-07 06:51:36+00:00,Sowmiya good service,2025-05,19,POSITIVE,['SERVICE'],6
+5,2025-05-07 06:51:14+00:00,Sowmiya good service,2025-05,19,POSITIVE,['SERVICE'],6
+5,2025-07-06 06:53:57+00:00,Good service for durga,2025-07,27,POSITIVE,['SERVICE'],6
+5,2025-06-21 13:56:22+00:00,Nice experience,2025-06,25,POSITIVE,['GENERAL'],13
+5,2025-03-30 07:42:18+00:00,Akalya A good service 👍,2025-03,13,POSITIVE,['SERVICE'],7
+5,2025-04-21 06:38:58+00:00,Sowmya - Good service and good food,2025-04,17,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+5,2025-03-31 15:07:27+00:00,"McD in mdu ❤️
+Good service by archana.",2025-03,14,POSITIVE,['SERVICE'],15
+5,2025-05-04 07:24:10+00:00,Sowmiya good service,2025-05,18,POSITIVE,['SERVICE'],7
+5,2025-04-05 08:48:02+00:00,Service was good - Akalya,2025-04,14,POSITIVE,['SERVICE'],8
+5,2025-06-20 11:07:10+00:00,I'm lovin it 😍 💕,2025-06,25,POSITIVE,['GENERAL'],11
+5,2025-04-02 09:36:14+00:00,Good service by venkat,2025-04,14,POSITIVE,['SERVICE'],9
+5,2025-03-31 10:14:16+00:00,Ramar's service is good,2025-03,14,POSITIVE,['SERVICE'],10
+5,2025-04-01 06:51:50+00:00,C Sowmiya offered best service,2025-04,14,POSITIVE,['SERVICE'],6
+5,2025-04-10 06:18:05+00:00,Services good sowmiya,2025-04,15,POSITIVE,['SERVICE'],6
+5,2025-04-19 15:19:15+00:00,"Agalya - the food was fantastic, Madurai's first McDonald's.",2025-04,16,POSITIVE,['FOOD_QUALITY'],15
+5,2025-04-12 07:30:25+00:00,Sowmiya mam good food service,2025-04,15,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-06-14 06:44:48+00:00,Good service for durga,2025-06,24,POSITIVE,['SERVICE'],6
+5,2025-05-07 10:27:20+00:00,Mds is good service,2025-05,19,POSITIVE,['SERVICE'],10
+4,2025-07-20 18:38:15+00:00,Not much varieties.,2025-07,29,POSITIVE,['GENERAL'],18
+5,2025-05-17 06:45:09+00:00,Anu hospitality is great,2025-05,20,POSITIVE,['GENERAL'],6
+5,2025-06-21 13:30:13+00:00,Good ambiance,2025-06,25,POSITIVE,['GENERAL'],13
+5,2025-04-13 09:11:25+00:00,"Akalya
+Staff are very kindly",2025-04,15,POSITIVE,"['SERVICE', 'STAFF']",9
+5,2025-05-15 09:45:04+00:00,Very nice restaurant,2025-05,20,POSITIVE,['GENERAL'],9
+5,2025-08-20 20:04:08+00:00,I liked,2025-08,34,POSITIVE,['GENERAL'],20
+5,2025-06-08 10:40:25+00:00,Excellent service for durga,2025-06,23,POSITIVE,['SERVICE'],10
+5,2025-03-31 09:38:51+00:00,Ramar service is good,2025-03,14,POSITIVE,['SERVICE'],9
+5,2025-06-08 10:38:44+00:00,Good service for durga,2025-06,23,POSITIVE,['SERVICE'],10
+3,2025-05-19 17:48:19+00:00,Worst experience ever,2025-05,21,NEGATIVE,['GENERAL'],17
+5,2025-06-02 11:15:55+00:00,Good service for durga,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-03-30 06:44:54+00:00,Awesome experience and tasty McD menus,2025-03,13,POSITIVE,['GENERAL'],6
+5,2025-04-02 15:56:06+00:00,Akaliya very kindness and friendly,2025-04,14,POSITIVE,['STAFF'],15
+5,2025-04-15 06:51:28+00:00,It was nice all the veg were nice,2025-04,16,POSITIVE,['GENERAL'],6
+5,2025-06-20 09:53:55+00:00,Food is tasty,2025-06,25,POSITIVE,['FOOD_QUALITY'],9
+5,2025-08-21 09:45:50+00:00,Nice food & nice atmosphere & service for durga,2025-08,34,POSITIVE,"['SERVICE', 'FOOD_QUALITY', 'AMBIENCE']",9
+5,2025-06-08 10:42:01+00:00,Nice service for durga,2025-06,23,POSITIVE,['SERVICE'],10
+5,2025-03-31 06:25:55+00:00,Sowmiya guided me through the ordering process,2025-03,14,POSITIVE,['GENERAL'],6
+5,2025-06-18 10:29:04+00:00,The food was awesome,2025-06,25,POSITIVE,['FOOD_QUALITY'],10
+5,2025-03-31 06:43:12+00:00,Akalya excellent Service,2025-03,14,POSITIVE,['SERVICE'],6
+5,2025-03-30 12:13:11+00:00,Nice service from Akalya,2025-03,13,POSITIVE,['SERVICE'],12
+5,2025-05-19 06:31:00+00:00,Good sevice,2025-05,21,POSITIVE,['GENERAL'],6
+5,2025-10-11 10:23:31+00:00,Nice food & nice service by durga,2025-10,41,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",10
+5,2025-03-31 17:14:27+00:00,Sivabharathi service is good,2025-03,14,POSITIVE,['SERVICE'],17
+5,2025-03-31 06:54:33+00:00,Akalya Service good,2025-03,14,POSITIVE,['SERVICE'],6
+5,2025-11-24 15:14:52+00:00,Good,2025-11,48,POSITIVE,['GENERAL'],15
+5,2025-06-05 11:05:43+00:00,Nice service for durga,2025-06,23,POSITIVE,['SERVICE'],11
+5,2025-04-15 15:07:21+00:00,Ranjith.p made a perfect latte !,2025-04,16,POSITIVE,['GENERAL'],15
+5,2025-04-19 06:52:15+00:00,Sowmiya service good,2025-04,16,POSITIVE,['SERVICE'],6
+5,2025-10-11 09:44:40+00:00,Nice service by durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-04-11 10:09:33+00:00,Akalya and Ramar has served good,2025-04,15,POSITIVE,['GENERAL'],10
+5,2025-10-11 09:31:15+00:00,Super service for durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-06-21 13:41:34+00:00,Neat and good,2025-06,25,POSITIVE,['GENERAL'],13
+5,2025-04-20 07:55:32+00:00,Sowmiya services good,2025-04,16,POSITIVE,['SERVICE'],7
+4,2025-03-30 14:21:11+00:00,ramar service is good,2025-03,13,POSITIVE,['SERVICE'],14
+5,2025-07-21 07:47:07+00:00,Super service for durga,2025-07,30,POSITIVE,['SERVICE'],7
+5,2025-07-03 11:42:53+00:00,Good 👍,2025-07,27,POSITIVE,['GENERAL'],11
+5,2025-04-30 06:33:47+00:00,Sowmiya good service,2025-04,18,POSITIVE,['SERVICE'],6
+5,2025-08-11 08:19:00+00:00,Super service for durga,2025-08,33,POSITIVE,['SERVICE'],8
+5,2025-04-04 11:38:27+00:00,Very Good Hospitality,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-06-12 17:06:54+00:00,Great ambiance,2025-06,24,POSITIVE,['GENERAL'],17
+5,2025-05-18 10:17:06+00:00,good service,2025-05,20,POSITIVE,['SERVICE'],10
+5,2025-09-15 09:46:43+00:00,Nice service for durga,2025-09,38,POSITIVE,['SERVICE'],9
+5,2025-04-23 07:11:52+00:00,Sowmiya - Good service,2025-04,17,POSITIVE,['SERVICE'],7
+5,2025-11-23 09:11:01+00:00,"Food quality super
+Customer service super Eswari",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-07-21 07:48:43+00:00,Super service for durga,2025-07,30,POSITIVE,['SERVICE'],7
+5,2025-09-18 10:15:32+00:00,Durga,2025-09,38,POSITIVE,['GENERAL'],10
+1,2025-06-25 08:22:27+00:00,Worst food.,2025-06,26,NEGATIVE,['FOOD_QUALITY'],8
+5,2025-03-30 14:22:11+00:00,Archana service is good,2025-03,13,POSITIVE,['SERVICE'],14
+5,2025-04-19 07:23:47+00:00,Sowmiya good service,2025-04,16,POSITIVE,['SERVICE'],7
+5,2025-05-28 14:04:59+00:00,Experience was superb!,2025-05,22,POSITIVE,['GENERAL'],14
+5,2025-03-31 08:19:11+00:00,Archana Service is good,2025-03,14,POSITIVE,['SERVICE'],8
+5,2025-10-14 11:22:04+00:00,Nice service for durga,2025-10,42,POSITIVE,['SERVICE'],11
+5,2025-08-25 10:15:02+00:00,Nice service for durga,2025-08,35,POSITIVE,['SERVICE'],10
+5,2025-10-10 08:44:50+00:00,Friendly service for durga,2025-10,41,POSITIVE,"['SERVICE', 'STAFF']",8
+5,2025-04-25 06:52:20+00:00,"Sowmiya
+Good service",2025-04,17,POSITIVE,['SERVICE'],6
+5,2025-04-30 10:51:21+00:00,Sowmiya good hospitality,2025-04,18,POSITIVE,['GENERAL'],10
+5,2025-04-30 10:05:28+00:00,Good service,2025-04,18,POSITIVE,['SERVICE'],10
+5,2025-07-21 07:49:38+00:00,Nice service for durga,2025-07,30,POSITIVE,['SERVICE'],7
+5,2025-04-07 08:02:19+00:00,Customer service is good,2025-04,15,POSITIVE,['SERVICE'],8
+5,2025-04-07 06:45:58+00:00,Sowmiya good service,2025-04,15,POSITIVE,['SERVICE'],6
+5,2025-07-16 09:34:01+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],9
+5,2025-04-28 10:42:36+00:00,Good service,2025-04,18,POSITIVE,['SERVICE'],10
+5,2025-05-15 16:59:04+00:00,Great environment ❤️,2025-05,20,POSITIVE,['AMBIENCE'],16
+5,2025-11-02 14:07:33+00:00,,2025-11,44,POSITIVE,['GENERAL'],14
+5,2025-04-28 11:13:15+00:00,Good service,2025-04,18,POSITIVE,['SERVICE'],11
+5,2025-06-26 08:23:57+00:00,Good service,2025-06,26,POSITIVE,['SERVICE'],8
+1,2025-10-29 14:04:28+00:00,ATMOSPHERE AWASO,2025-10,44,NEGATIVE,['AMBIENCE'],14
+5,2025-03-31 08:16:48+00:00,Archana services is good,2025-03,14,POSITIVE,['SERVICE'],8
+3,2025-05-05 11:27:21+00:00,Avoid this crowded place,2025-05,19,NEGATIVE,['INFRASTRUCTURE'],11
+5,2025-05-09 06:55:47+00:00,"Thanks to sowmiya, Goods by",2025-05,19,POSITIVE,['GENERAL'],6
+5,2025-03-31 13:55:12+00:00,SivaBharathi Service is good,2025-03,14,POSITIVE,['SERVICE'],13
+5,2025-10-04 07:54:17+00:00,Good,2025-10,40,POSITIVE,['GENERAL'],7
+5,2025-07-23 08:08:26+00:00,ok,2025-07,30,POSITIVE,['GENERAL'],8
+4,2025-05-13 11:07:53+00:00,Lightly delay in service,2025-05,20,NEUTRAL,"['SERVICE', 'WAIT_TIME']",11
+5,2025-06-08 10:30:04+00:00,Excellent service for durga,2025-06,23,POSITIVE,['SERVICE'],10
+1,2025-11-02 04:12:20+00:00,Worst,2025-11,44,NEGATIVE,['GENERAL'],4
+5,2025-04-14 15:31:26+00:00,Akalya friendly behavior,2025-04,16,POSITIVE,['STAFF'],15
+5,2025-07-04 11:09:22+00:00,😁 happy coustomer,2025-07,27,POSITIVE,['GENERAL'],11
+5,2025-03-31 13:04:33+00:00,Nice !! Super good,2025-03,14,POSITIVE,['GENERAL'],13
+4,2025-03-30 08:24:47+00:00,Akalya food is good,2025-03,13,POSITIVE,['FOOD_QUALITY'],8
+5,2025-04-30 09:24:34+00:00,Nice work,2025-04,18,POSITIVE,['GENERAL'],9
+5,2025-06-20 08:16:43+00:00,"Good
+
+By prince",2025-06,25,POSITIVE,['GENERAL'],8
+3,2025-05-12 18:36:48+00:00,Simply good,2025-05,20,POSITIVE,['GENERAL'],18
+5,2025-04-27 06:28:54+00:00,Sowmiya good hospitality,2025-04,17,POSITIVE,['GENERAL'],6
+5,2025-09-14 17:18:49+00:00,Good,2025-09,37,POSITIVE,['GENERAL'],17
+5,2025-04-12 10:30:44+00:00,Akalya -friendly staff👍🏻👍🏻👍🏻,2025-04,15,POSITIVE,"['SERVICE', 'STAFF']",10
+5,2025-04-09 14:22:45+00:00,Awesome service,2025-04,15,POSITIVE,['SERVICE'],14
+5,2025-04-13 13:16:13+00:00,Best service,2025-04,15,POSITIVE,['SERVICE'],13
+5,2025-08-05 08:16:26+00:00,Good,2025-08,32,POSITIVE,['GENERAL'],8
+5,2025-10-10 08:46:29+00:00,Super service for durga,2025-10,41,POSITIVE,['SERVICE'],8
+5,2025-08-01 06:23:56+00:00,Excellent,2025-08,31,POSITIVE,['GENERAL'],6
+5,2025-08-12 07:01:03+00:00,Excellent,2025-08,33,POSITIVE,['GENERAL'],7
+5,2025-05-07 13:25:29+00:00,Affordable and quality.,2025-05,19,POSITIVE,['FOOD_QUALITY'],13
+5,2025-06-11 11:47:13+00:00,Soumya,2025-06,24,POSITIVE,['GENERAL'],11
+5,2025-08-04 10:41:17+00:00,Super service for durga,2025-08,32,POSITIVE,['SERVICE'],10
+5,2025-04-04 15:17:36+00:00,The service was amazing!!!,2025-04,14,POSITIVE,['SERVICE'],15
+5,2025-09-14 10:20:02+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-04-19 08:03:10+00:00,Sowmiya:good service,2025-04,16,POSITIVE,['SERVICE'],8
+5,2025-08-29 07:08:46+00:00,Nice service for durga,2025-08,35,POSITIVE,['SERVICE'],7
+5,2025-11-23 13:08:00+00:00,"Customer service Super
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",13
+5,2025-06-29 16:32:18+00:00,Good,2025-06,26,POSITIVE,['GENERAL'],16
+5,2025-06-20 08:15:17+00:00,Good,2025-06,25,POSITIVE,['GENERAL'],8
+5,2025-06-20 09:46:35+00:00,Happy,2025-06,25,POSITIVE,['GENERAL'],9
+5,2025-11-21 12:10:57+00:00,"Food quality super
+Customer service super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",12
+5,2025-06-20 10:01:50+00:00,Happy to visit McDonald's,2025-06,25,POSITIVE,['GENERAL'],10
+5,2025-08-14 09:26:08+00:00,nice service for durga,2025-08,33,POSITIVE,['SERVICE'],9
+5,2025-07-15 08:52:29+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],8
+5,2025-07-21 07:45:35+00:00,Nice service for durga,2025-07,30,POSITIVE,['SERVICE'],7
+5,2025-03-30 07:03:25+00:00,Very good,2025-03,13,POSITIVE,['GENERAL'],7
+5,2025-05-13 12:19:28+00:00,Food good 😊,2025-05,20,POSITIVE,['FOOD_QUALITY'],12
+5,2025-04-23 08:08:44+00:00,Holdcoffe is very bad,2025-04,17,NEUTRAL,['GENERAL'],8
+4,2025-06-07 08:48:11+00:00,Happy,2025-06,23,POSITIVE,['GENERAL'],8
+5,2025-04-10 07:02:26+00:00,Nice srives,2025-04,15,POSITIVE,['GENERAL'],7
+5,2025-04-26 04:59:42+00:00,Delicious food .,2025-04,17,POSITIVE,['FOOD_QUALITY'],4
+5,2025-08-13 09:16:05+00:00,Super service for durga,2025-08,33,POSITIVE,['SERVICE'],9
+1,2025-04-12 12:22:43+00:00,Worst experience,2025-04,15,NEGATIVE,['GENERAL'],12
+5,2025-04-13 15:16:30+00:00,Happy :),2025-04,15,POSITIVE,['GENERAL'],15
+5,2025-09-14 10:18:14+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-05-06 06:45:14+00:00,Sowmiy,2025-05,19,POSITIVE,['GENERAL'],6
+5,2025-11-23 12:17:26+00:00,"Customer service super 👌
+Food quality 👌",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",12
+5,2025-11-23 09:12:38+00:00,"Food quality Super
+Customer service Super Eswari",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-05-05 07:40:46+00:00,Sowmiy,2025-05,19,POSITIVE,['GENERAL'],7
+5,2025-08-25 07:36:33+00:00,Nice service for durga,2025-08,35,POSITIVE,['SERVICE'],7
+5,2025-08-25 07:34:28+00:00,Nice service for durga,2025-08,35,POSITIVE,['SERVICE'],7
+5,2025-07-15 08:50:26+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],8
+5,2025-07-20 11:00:20+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],11
+1,2025-04-10 06:16:01+00:00,No taste burger,2025-04,15,NEGATIVE,['FOOD_QUALITY'],6
+4,2025-05-09 09:46:49+00:00,Good,2025-05,19,POSITIVE,['GENERAL'],9
+5,2025-06-19 06:10:20+00:00,Super food,2025-06,25,POSITIVE,['FOOD_QUALITY'],6
+5,2025-04-10 06:13:56+00:00,Sowimy,2025-04,15,POSITIVE,['GENERAL'],6
+5,2025-04-30 10:19:48+00:00,Awesome,2025-04,18,POSITIVE,['GENERAL'],10
+5,2025-04-28 10:48:50+00:00,Good,2025-04,18,POSITIVE,['GENERAL'],10
+4,2025-04-01 11:24:20+00:00,Durga,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-09-13 11:31:27+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],11
+5,2025-03-30 10:04:58+00:00,Akalya.A service,2025-03,13,POSITIVE,['SERVICE'],10
+5,2025-10-11 10:13:49+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],10
+5,2025-10-10 10:57:36+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],10
+5,2025-08-11 08:15:50+00:00,Nice service for durga,2025-08,33,POSITIVE,['SERVICE'],8
+5,2025-07-20 10:59:03+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],10
+5,2025-11-22 07:47:08+00:00,"Food quality super
+Customer service super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-07-15 08:42:12+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],8
+5,2025-04-05 07:52:15+00:00,Best in Madurai,2025-04,14,POSITIVE,['GENERAL'],7
+5,2025-11-24 07:12:02+00:00,"Customer service super
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-11-23 13:04:36+00:00,"Customer service super
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",13
+5,2025-09-13 10:55:18+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-11-24 09:24:25+00:00,"Customer service super Eswari
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-09-04 11:50:28+00:00,Nice service for durga,2025-09,36,POSITIVE,['SERVICE'],11
+5,2025-10-10 10:39:03+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],10
+5,2025-07-15 08:11:46+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],8
+5,2025-03-04 09:17:21+00:00,Is it open?,2025-03,10,POSITIVE,['GENERAL'],9
+5,2025-08-13 09:14:40+00:00,Nice service for durga,2025-08,33,POSITIVE,['SERVICE'],9
+5,2025-08-05 06:47:54+00:00,Nice service for durga,2025-08,32,POSITIVE,['SERVICE'],6
+5,2025-07-19 11:33:41+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-07-24 08:00:00+00:00,nice service for durga,2025-07,30,POSITIVE,['SERVICE'],8
+5,2025-06-23 14:47:43+00:00,,2025-06,26,POSITIVE,['GENERAL'],14
+5,2025-09-12 05:27:47+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],5
+5,2025-11-24 07:08:43+00:00,"Customer service super Eswari
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-09-12 10:22:18+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-10-10 09:10:44+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-08-10 11:27:41+00:00,Nice service for durga,2025-08,32,POSITIVE,['SERVICE'],11
+5,2025-08-10 11:15:30+00:00,Nice service for durga,2025-08,32,POSITIVE,['SERVICE'],11
+5,2025-08-14 10:30:17+00:00,Nice service for durga,2025-08,33,POSITIVE,['SERVICE'],10
+5,2025-08-14 10:27:29+00:00,Nice service for durga,2025-08,33,POSITIVE,['SERVICE'],10
+5,2025-08-04 10:40:23+00:00,Nice service for durga,2025-08,32,POSITIVE,['SERVICE'],10
+5,2025-09-24 07:40:21+00:00,Nice service for durga,2025-09,39,POSITIVE,['SERVICE'],7
+5,2025-07-19 11:32:46+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-07-14 11:10:47+00:00,Good service for durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-07-19 11:25:20+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],11
+5,2025-11-24 07:07:32+00:00,"Customer service super Eswari
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-11-23 12:52:48+00:00,"Customer service super Eswari
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",12
+5,2025-11-23 12:47:04+00:00,"Customer service super Eswari
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",12
+5,2025-10-10 09:04:43+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],9
+5,2025-10-10 08:43:10+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],8
+5,2025-10-10 07:20:29+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],7
+5,2025-10-08 10:06:39+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],10
+5,2025-10-08 10:02:27+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],10
+5,2025-10-08 07:09:57+00:00,Nice service for durga,2025-10,41,POSITIVE,['SERVICE'],7
+5,2025-10-04 07:53:38+00:00,Nice service for durga,2025-10,40,POSITIVE,['SERVICE'],7
+5,2025-09-11 10:53:31+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-09-11 10:32:46+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-09-11 10:25:35+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],10
+5,2025-09-11 09:25:29+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],9
+5,2025-09-11 08:58:18+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],8
+5,2025-09-11 08:57:38+00:00,Nice service for durga,2025-09,37,POSITIVE,['SERVICE'],8
+5,2025-09-06 11:47:53+00:00,Nice service for durga,2025-09,36,POSITIVE,['SERVICE'],11
+5,2025-09-06 11:40:54+00:00,Nice service for durga,2025-09,36,POSITIVE,['SERVICE'],11
+5,2025-08-17 07:17:03+00:00,Nice service for durga,2025-08,33,POSITIVE,['SERVICE'],7
+5,2025-07-15 09:39:45+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],9
+5,2025-07-15 08:16:08+00:00,Nice service for durga,2025-07,29,POSITIVE,['SERVICE'],8
+1,2025-11-30 02:58:03+00:00,Bad experience,2025-11,48,NEGATIVE,['GENERAL'],2
+5,2025-11-27 08:05:56+00:00,"Customer service super
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-11-27 08:04:18+00:00,"Customer service super
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-11-27 07:43:15+00:00,Customer service super,2025-11,48,POSITIVE,['SERVICE'],7
+5,2025-11-27 06:27:08+00:00,"Customer service super
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",6
+5,2025-11-26 08:39:30+00:00,Good,2025-11,48,POSITIVE,['GENERAL'],8
+5,2025-11-26 08:38:49+00:00,Good,2025-11,48,POSITIVE,['GENERAL'],8
+5,2025-11-26 08:00:34+00:00,Service was really good food also tasted good,2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",8
+5,2025-11-26 07:46:45+00:00,Good atmosphere and quick,2025-11,48,POSITIVE,"['AMBIENCE', 'WAIT_TIME']",7
+5,2025-11-26 07:42:45+00:00,"Food quality super
+Customer service super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",7
+5,2025-11-24 11:03:39+00:00,"Customer service super
+Food quality super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",11
+5,2025-11-24 11:01:55+00:00,"Food quality super
+Customer service super",2025-11,48,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",11
+5,2025-11-23 14:49:22+00:00,Eswari warm welcome and her service is great,2025-11,47,POSITIVE,['SERVICE'],14
+5,2025-11-23 13:10:30+00:00,"Customer service super Eswari
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",13
+5,2025-11-23 13:03:15+00:00,"Customer service super
+Food quality super",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",13
+5,2025-11-23 09:09:39+00:00,Food quality super    Customer service super Eswari,2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-11-22 14:23:33+00:00,Grt place for enjoying,2025-11,47,POSITIVE,['INFRASTRUCTURE'],14
+5,2025-11-22 09:11:23+00:00,"Food quality super
+Customer service super Eswari",2025-11,47,POSITIVE,"['SERVICE', 'FOOD_QUALITY']",9
+5,2025-09-11 14:13:57+00:00,Worst premium hot chocolate coffee 😞☕ sorry guy's antha coffee romba hot ha vaila vaikka ve mudiyala child yarathu kudichanga na avalo tha avlo hot ha Iruku ... Next time konjam pathu pannunga McDonald's,2025-09,37,NEUTRAL,['WAIT_TIME'],14
+1,2025-07-24 13:45:33+00:00,Rmba kevalama irukuthu taste vai la vaika mudiyala nuggets la kallu mari irunthuchu dustbin tha kotunom yarum pogathiga odampu mudiyama pogirum,2025-07,30,NEGATIVE,['FOOD_QUALITY'],13
+5,2025-07-14 11:29:30+00:00,Very good staff sowmiya,2025-07,29,POSITIVE,"['SERVICE', 'STAFF']",11
+5,2025-07-11 11:55:53+00:00,Good ambiance gudd food,2025-07,28,POSITIVE,['FOOD_QUALITY'],11
+5,2025-07-09 10:50:58+00:00,Nanthakumar good service 👏,2025-07,28,POSITIVE,['SERVICE'],10
+1,2025-05-26 13:20:50+00:00,Good excellent muthu priya,2025-05,22,NEUTRAL,['GENERAL'],13
+5,2025-07-03 11:43:29+00:00,Nantha good service,2025-07,27,POSITIVE,['SERVICE'],11
+5,2025-03-31 10:10:35+00:00,Akalya akkas service was good :),2025-03,14,POSITIVE,['SERVICE'],10
+5,2025-04-29 11:02:05+00:00,"Pradeep is friendly கேரக்டர் பெர்சன் ,❤️",2025-04,18,POSITIVE,['STAFF'],11
+5,2025-04-19 15:00:44+00:00,Akalayaa good at handling customer,2025-04,16,POSITIVE,['GENERAL'],15
+5,2025-04-19 14:59:33+00:00,Akalayaa good at handling customer,2025-04,16,POSITIVE,['GENERAL'],14
+5,2025-04-03 08:50:48+00:00,Akalya good servic,2025-04,14,POSITIVE,['GENERAL'],8
+3,2025-11-02 12:15:42+00:00,,2025-11,44,NEUTRAL,['GENERAL'],12
+5,2025-09-30 10:28:01+00:00,,2025-09,40,POSITIVE,['GENERAL'],10
+5,2025-07-04 11:15:16+00:00,Eeeeee 💋♥️,2025-07,27,POSITIVE,['GENERAL'],11
+5,2025-05-16 11:17:14+00:00,Sowmia,2025-05,20,POSITIVE,['GENERAL'],11
+5,2025-07-27 04:58:41+00:00,,2025-07,30,POSITIVE,['GENERAL'],4
+5,2025-05-15 11:12:27+00:00,Anu,2025-05,20,POSITIVE,['GENERAL'],11
+4,2025-07-05 11:57:07+00:00,,2025-07,27,POSITIVE,['GENERAL'],11
+5,2025-05-14 07:03:55+00:00,Sowmiya,2025-05,20,POSITIVE,['GENERAL'],7
+5,2025-05-09 07:55:50+00:00,Sowmiya,2025-05,19,POSITIVE,['GENERAL'],7
+5,2025-05-09 06:53:32+00:00,Sowmiya,2025-05,19,POSITIVE,['GENERAL'],6
+5,2025-05-07 07:33:19+00:00,Sowmiya,2025-05,19,POSITIVE,['GENERAL'],7
+5,2025-05-07 06:54:29+00:00,Sowmiya,2025-05,19,POSITIVE,['GENERAL'],6
+5,2025-05-07 06:52:57+00:00,Sowmiya,2025-05,19,POSITIVE,['GENERAL'],6
+5,2025-05-06 06:46:48+00:00,Somiya,2025-05,19,POSITIVE,['GENERAL'],6
+5,2025-05-02 05:51:37+00:00,Sowmiya,2025-05,18,POSITIVE,['GENERAL'],5
+5,2025-05-16 06:21:31+00:00,Sowmya,2025-05,20,POSITIVE,['GENERAL'],6
+4,2025-08-30 04:15:03+00:00,,2025-08,35,POSITIVE,['GENERAL'],4
+5,2025-05-12 07:25:05+00:00,Sowmya,2025-05,20,POSITIVE,['GENERAL'],7
+5,2025-04-27 05:44:40+00:00,Sowmiya,2025-04,17,POSITIVE,['GENERAL'],5
+5,2025-04-21 06:40:33+00:00,Sowmiya,2025-04,17,POSITIVE,['GENERAL'],6
+5,2025-04-08 08:38:31+00:00,,2025-04,15,POSITIVE,['GENERAL'],8
+5,2025-04-04 11:37:35+00:00,,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-05-04 08:31:15+00:00,,2025-05,18,POSITIVE,['GENERAL'],8
+5,2025-04-04 11:40:01+00:00,,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-03-31 16:54:28+00:00,,2025-03,14,POSITIVE,['GENERAL'],16
+5,2025-11-24 16:22:59+00:00,,2025-11,48,POSITIVE,['GENERAL'],16
+5,2025-11-24 15:16:42+00:00,,2025-11,48,POSITIVE,['GENERAL'],15
+5,2025-11-24 15:15:47+00:00,,2025-11,48,POSITIVE,['GENERAL'],15
+5,2025-11-23 16:35:02+00:00,,2025-11,47,POSITIVE,['GENERAL'],16
+4,2025-11-23 15:47:18+00:00,,2025-11,47,POSITIVE,['GENERAL'],15
+5,2025-11-23 14:07:31+00:00,,2025-11,47,POSITIVE,['GENERAL'],14
+5,2025-11-23 12:07:53+00:00,,2025-11,47,POSITIVE,['GENERAL'],12
+5,2025-11-23 12:04:56+00:00,,2025-11,47,POSITIVE,['GENERAL'],12
+5,2025-11-23 11:08:29+00:00,,2025-11,47,POSITIVE,['GENERAL'],11
+5,2025-11-23 12:49:49+00:00,,2025-11,47,POSITIVE,['GENERAL'],12
+5,2025-11-23 12:48:29+00:00,,2025-11,47,POSITIVE,['GENERAL'],12
+5,2025-11-22 09:06:39+00:00,,2025-11,47,POSITIVE,['GENERAL'],9
+5,2025-11-11 20:49:47+00:00,,2025-11,46,POSITIVE,['GENERAL'],20
+5,2025-11-07 11:25:13+00:00,,2025-11,45,POSITIVE,['GENERAL'],11
+1,2025-11-06 17:24:13+00:00,,2025-11,45,NEGATIVE,['GENERAL'],17
+1,2025-11-01 11:12:26+00:00,,2025-11,44,NEGATIVE,['GENERAL'],11
+5,2025-10-31 16:31:26+00:00,,2025-10,44,POSITIVE,['GENERAL'],16
+4,2025-10-29 17:17:29+00:00,,2025-10,44,POSITIVE,['GENERAL'],17
+5,2025-10-29 16:00:41+00:00,,2025-10,44,POSITIVE,['GENERAL'],16
+5,2025-10-27 07:11:05+00:00,,2025-10,44,POSITIVE,['GENERAL'],7
+5,2025-10-26 12:05:45+00:00,,2025-10,43,POSITIVE,['GENERAL'],12
+5,2025-10-25 13:04:50+00:00,,2025-10,43,POSITIVE,['GENERAL'],13
+4,2025-10-22 17:38:15+00:00,,2025-10,43,POSITIVE,['GENERAL'],17
+5,2025-10-12 14:00:30+00:00,,2025-10,41,POSITIVE,['GENERAL'],14
+5,2025-10-12 07:00:12+00:00,,2025-10,41,POSITIVE,['GENERAL'],7
+4,2025-10-12 12:19:49+00:00,,2025-10,41,POSITIVE,['GENERAL'],12
+4,2025-10-10 02:08:56+00:00,,2025-10,41,POSITIVE,['GENERAL'],2
+5,2025-10-08 15:03:55+00:00,,2025-10,41,POSITIVE,['GENERAL'],15
+4,2025-10-03 14:49:55+00:00,,2025-10,40,POSITIVE,['GENERAL'],14
+5,2025-10-02 05:29:48+00:00,,2025-10,40,POSITIVE,['GENERAL'],5
+5,2025-09-30 19:16:09+00:00,,2025-09,40,POSITIVE,['GENERAL'],19
+5,2025-09-28 05:12:33+00:00,,2025-09,39,POSITIVE,['GENERAL'],5
+3,2025-09-28 15:45:47+00:00,,2025-09,39,NEUTRAL,['GENERAL'],15
+4,2025-09-23 09:35:43+00:00,,2025-09,39,POSITIVE,['GENERAL'],9
+5,2025-09-21 06:43:23+00:00,,2025-09,38,POSITIVE,['GENERAL'],6
+5,2025-09-18 18:44:55+00:00,,2025-09,38,POSITIVE,['GENERAL'],18
+5,2025-09-18 11:16:02+00:00,,2025-09,38,POSITIVE,['GENERAL'],11
+5,2025-09-14 05:31:44+00:00,,2025-09,37,POSITIVE,['GENERAL'],5
+5,2025-09-12 03:46:51+00:00,,2025-09,37,POSITIVE,['GENERAL'],3
+4,2025-09-14 16:21:10+00:00,,2025-09,37,POSITIVE,['GENERAL'],16
+5,2025-09-08 05:47:10+00:00,,2025-09,37,POSITIVE,['GENERAL'],5
+4,2025-08-31 11:45:04+00:00,,2025-08,35,POSITIVE,['GENERAL'],11
+4,2025-09-04 02:08:48+00:00,,2025-09,36,POSITIVE,['GENERAL'],2
+2,2025-09-05 16:03:27+00:00,,2025-09,36,NEGATIVE,['GENERAL'],16
+5,2025-09-01 14:28:44+00:00,,2025-09,36,POSITIVE,['GENERAL'],14
+5,2025-09-01 18:11:55+00:00,,2025-09,36,POSITIVE,['GENERAL'],18
+5,2025-08-28 08:18:36+00:00,,2025-08,35,POSITIVE,['GENERAL'],8
+5,2025-08-28 19:54:07+00:00,,2025-08,35,POSITIVE,['GENERAL'],19
+5,2025-08-27 17:41:06+00:00,,2025-08,35,POSITIVE,['GENERAL'],17
+5,2025-08-26 03:31:16+00:00,,2025-08,35,POSITIVE,['GENERAL'],3
+4,2025-08-22 17:00:15+00:00,,2025-08,34,POSITIVE,['GENERAL'],17
+1,2025-08-22 16:08:04+00:00,,2025-08,34,NEGATIVE,['GENERAL'],16
+5,2025-08-20 18:51:01+00:00,,2025-08,34,POSITIVE,['GENERAL'],18
+3,2025-08-21 08:19:06+00:00,,2025-08,34,NEUTRAL,['GENERAL'],8
+5,2025-08-16 09:24:32+00:00,,2025-08,33,POSITIVE,['GENERAL'],9
+3,2025-08-19 02:48:16+00:00,,2025-08,34,NEUTRAL,['GENERAL'],2
+4,2025-08-13 01:10:56+00:00,,2025-08,33,POSITIVE,['GENERAL'],1
+5,2025-08-12 03:43:15+00:00,,2025-08,33,POSITIVE,['GENERAL'],3
+3,2025-08-13 17:02:07+00:00,,2025-08,33,NEUTRAL,['GENERAL'],17
+5,2025-08-10 11:25:59+00:00,,2025-08,32,POSITIVE,['GENERAL'],11
+3,2025-08-10 10:57:03+00:00,,2025-08,32,NEUTRAL,['GENERAL'],10
+5,2025-08-18 13:50:14+00:00,,2025-08,34,POSITIVE,['GENERAL'],13
+5,2025-08-04 08:19:42+00:00,,2025-08,32,POSITIVE,['GENERAL'],8
+5,2025-08-01 06:32:34+00:00,,2025-08,31,POSITIVE,['GENERAL'],6
+4,2025-08-06 04:42:50+00:00,,2025-08,32,POSITIVE,['GENERAL'],4
+5,2025-07-31 10:26:41+00:00,,2025-07,31,POSITIVE,['GENERAL'],10
+4,2025-07-31 07:03:24+00:00,,2025-07,31,POSITIVE,['GENERAL'],7
+5,2025-07-28 09:53:31+00:00,,2025-07,31,POSITIVE,['GENERAL'],9
+5,2025-07-28 09:54:15+00:00,,2025-07,31,POSITIVE,['GENERAL'],9
+5,2025-07-28 09:54:05+00:00,,2025-07,31,POSITIVE,['GENERAL'],9
+3,2025-07-26 15:54:27+00:00,,2025-07,30,NEUTRAL,['GENERAL'],15
+4,2025-07-26 03:00:38+00:00,,2025-07,30,POSITIVE,['GENERAL'],3
+4,2025-07-24 12:40:38+00:00,,2025-07,30,POSITIVE,['GENERAL'],12
+2,2025-07-24 10:58:29+00:00,,2025-07,30,NEGATIVE,['GENERAL'],10
+5,2025-07-24 10:57:44+00:00,,2025-07,30,POSITIVE,['GENERAL'],10
+5,2025-07-19 11:06:11+00:00,,2025-07,29,POSITIVE,['GENERAL'],11
+1,2025-07-18 13:54:31+00:00,,2025-07,29,NEGATIVE,['GENERAL'],13
+1,2025-07-09 16:46:18+00:00,,2025-07,28,NEGATIVE,['GENERAL'],16
+5,2025-07-12 12:06:04+00:00,,2025-07,28,POSITIVE,['GENERAL'],12
+5,2025-07-12 10:25:25+00:00,,2025-07,28,POSITIVE,['GENERAL'],10
+5,2025-07-09 02:54:08+00:00,,2025-07,28,POSITIVE,['GENERAL'],2
+5,2025-07-11 11:06:53+00:00,,2025-07,28,POSITIVE,['GENERAL'],11
+3,2025-07-09 12:48:38+00:00,,2025-07,28,NEUTRAL,['GENERAL'],12
+5,2025-07-09 11:13:07+00:00,,2025-07,28,POSITIVE,['GENERAL'],11
+5,2025-07-06 06:56:51+00:00,,2025-07,27,POSITIVE,['GENERAL'],6
+5,2025-07-05 12:29:03+00:00,,2025-07,27,POSITIVE,['GENERAL'],12
+5,2025-07-05 12:24:07+00:00,,2025-07,27,POSITIVE,['GENERAL'],12
+5,2025-07-03 11:43:39+00:00,,2025-07,27,POSITIVE,['GENERAL'],11
+5,2025-07-02 10:31:57+00:00,,2025-07,27,POSITIVE,['GENERAL'],10
+1,2025-07-02 02:59:23+00:00,,2025-07,27,NEGATIVE,['GENERAL'],2
+5,2025-07-01 16:11:03+00:00,,2025-07,27,POSITIVE,['GENERAL'],16
+2,2025-06-25 06:23:44+00:00,,2025-06,26,NEGATIVE,['GENERAL'],6
+5,2025-06-26 05:07:24+00:00,,2025-06,26,POSITIVE,['GENERAL'],5
+5,2025-06-24 17:21:24+00:00,,2025-06,26,POSITIVE,['GENERAL'],17
+5,2025-06-21 12:11:48+00:00,,2025-06,25,POSITIVE,['GENERAL'],12
+5,2025-06-20 10:48:04+00:00,,2025-06,25,POSITIVE,['GENERAL'],10
+5,2025-06-21 12:42:02+00:00,,2025-06,25,POSITIVE,['GENERAL'],12
+5,2025-06-21 12:19:05+00:00,,2025-06,25,POSITIVE,['GENERAL'],12
+5,2025-06-20 14:22:10+00:00,,2025-06,25,POSITIVE,['GENERAL'],14
+5,2025-06-20 14:21:32+00:00,,2025-06,25,POSITIVE,['GENERAL'],14
+5,2025-06-19 11:19:24+00:00,,2025-06,25,POSITIVE,['GENERAL'],11
+5,2025-06-19 11:16:50+00:00,,2025-06,25,POSITIVE,['GENERAL'],11
+5,2025-06-18 10:40:19+00:00,,2025-06,25,POSITIVE,['GENERAL'],10
+4,2025-06-08 16:52:14+00:00,,2025-06,23,POSITIVE,['GENERAL'],16
+5,2025-06-10 16:37:27+00:00,,2025-06,24,POSITIVE,['GENERAL'],16
+5,2025-06-13 12:42:02+00:00,,2025-06,24,POSITIVE,['GENERAL'],12
+5,2025-06-08 06:08:38+00:00,,2025-06,23,POSITIVE,['GENERAL'],6
+4,2025-06-04 08:30:44+00:00,,2025-06,23,POSITIVE,['GENERAL'],8
+5,2025-06-09 17:16:21+00:00,,2025-06,24,POSITIVE,['GENERAL'],17
+5,2025-06-05 11:00:24+00:00,,2025-06,23,POSITIVE,['GENERAL'],11
+5,2025-06-08 08:39:43+00:00,,2025-06,23,POSITIVE,['GENERAL'],8
+5,2025-06-08 08:39:29+00:00,,2025-06,23,POSITIVE,['GENERAL'],8
+3,2025-06-05 08:32:18+00:00,,2025-06,23,NEUTRAL,['GENERAL'],8
+5,2025-06-06 05:16:13+00:00,,2025-06,23,POSITIVE,['GENERAL'],5
+4,2025-05-28 18:01:30+00:00,,2025-05,22,POSITIVE,['GENERAL'],18
+5,2025-05-28 14:05:10+00:00,,2025-05,22,POSITIVE,['GENERAL'],14
+4,2025-05-27 02:54:30+00:00,,2025-05,22,POSITIVE,['GENERAL'],2
+4,2025-05-26 18:18:37+00:00,,2025-05,22,POSITIVE,['GENERAL'],18
+4,2025-05-25 00:16:28+00:00,,2025-05,21,POSITIVE,['GENERAL'],0
+5,2025-05-21 08:21:11+00:00,,2025-05,21,POSITIVE,['GENERAL'],8
+5,2025-05-24 05:23:34+00:00,,2025-05,21,POSITIVE,['GENERAL'],5
+5,2025-05-24 12:20:37+00:00,,2025-05,21,POSITIVE,['GENERAL'],12
+4,2025-05-22 17:45:22+00:00,,2025-05,21,POSITIVE,['GENERAL'],17
+5,2025-05-19 09:46:32+00:00,,2025-05,21,POSITIVE,['GENERAL'],9
+1,2025-05-19 08:42:55+00:00,,2025-05,21,NEGATIVE,['GENERAL'],8
+5,2025-05-18 17:06:02+00:00,,2025-05,20,POSITIVE,['GENERAL'],17
+4,2025-05-17 06:42:56+00:00,,2025-05,20,POSITIVE,['GENERAL'],6
+5,2025-05-16 11:15:38+00:00,,2025-05,20,POSITIVE,['GENERAL'],11
+5,2025-05-15 07:50:02+00:00,,2025-05,20,POSITIVE,['GENERAL'],7
+5,2025-05-14 11:55:13+00:00,,2025-05,20,POSITIVE,['GENERAL'],11
+5,2025-05-11 05:55:02+00:00,,2025-05,19,POSITIVE,['GENERAL'],5
+5,2025-05-13 12:14:21+00:00,,2025-05,20,POSITIVE,['GENERAL'],12
+4,2025-05-13 09:01:38+00:00,,2025-05,20,POSITIVE,['GENERAL'],9
+5,2025-05-06 10:00:43+00:00,,2025-05,19,POSITIVE,['GENERAL'],10
+5,2025-05-05 15:47:22+00:00,,2025-05,19,POSITIVE,['GENERAL'],15
+4,2025-05-03 09:41:57+00:00,,2025-05,18,POSITIVE,['GENERAL'],9
+5,2025-04-28 10:49:08+00:00,,2025-04,18,POSITIVE,['GENERAL'],10
+5,2025-05-01 04:22:24+00:00,,2025-05,18,POSITIVE,['GENERAL'],4
+5,2025-04-30 04:18:05+00:00,,2025-04,18,POSITIVE,['GENERAL'],4
+4,2025-04-27 14:29:26+00:00,,2025-04,17,POSITIVE,['GENERAL'],14
+5,2025-04-24 12:19:59+00:00,,2025-04,17,POSITIVE,['GENERAL'],12
+4,2025-04-23 16:17:36+00:00,,2025-04,17,POSITIVE,['GENERAL'],16
+5,2025-04-15 18:24:02+00:00,,2025-04,16,POSITIVE,['GENERAL'],18
+5,2025-04-18 15:42:41+00:00,,2025-04,16,POSITIVE,['GENERAL'],15
+2,2025-04-14 18:05:29+00:00,,2025-04,16,NEGATIVE,['GENERAL'],18
+4,2025-04-14 13:20:09+00:00,,2025-04,16,POSITIVE,['GENERAL'],13
+5,2025-04-13 11:44:24+00:00,,2025-04,15,POSITIVE,['GENERAL'],11
+5,2025-04-12 08:52:17+00:00,,2025-04,15,POSITIVE,['GENERAL'],8
+5,2025-04-12 08:47:23+00:00,,2025-04,15,POSITIVE,['GENERAL'],8
+5,2025-04-11 21:21:03+00:00,,2025-04,15,POSITIVE,['GENERAL'],21
+5,2025-04-10 06:29:01+00:00,,2025-04,15,POSITIVE,['GENERAL'],6
+5,2025-04-09 12:03:48+00:00,,2025-04,15,POSITIVE,['GENERAL'],12
+5,2025-04-04 11:36:19+00:00,,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-04-03 13:18:45+00:00,,2025-04,14,POSITIVE,['GENERAL'],13
+5,2025-04-04 15:16:27+00:00,,2025-04,14,POSITIVE,['GENERAL'],15
+4,2025-04-07 01:27:53+00:00,,2025-04,15,POSITIVE,['GENERAL'],1
+5,2025-04-07 09:10:59+00:00,,2025-04,15,POSITIVE,['GENERAL'],9
+5,2025-04-02 12:42:58+00:00,,2025-04,14,POSITIVE,['GENERAL'],12
+5,2025-04-05 11:20:27+00:00,,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-04-05 10:04:59+00:00,,2025-04,14,POSITIVE,['GENERAL'],10
+5,2025-04-05 10:03:44+00:00,,2025-04,14,POSITIVE,['GENERAL'],10
+5,2025-04-02 08:48:56+00:00,,2025-04,14,POSITIVE,['GENERAL'],8
+4,2025-04-02 09:36:29+00:00,,2025-04,14,POSITIVE,['GENERAL'],9
+1,2025-04-04 19:07:21+00:00,,2025-04,14,NEGATIVE,['GENERAL'],19
+5,2025-04-04 11:36:39+00:00,,2025-04,14,POSITIVE,['GENERAL'],11
+5,2025-03-30 07:33:57+00:00,,2025-03,13,POSITIVE,['GENERAL'],7
+5,2025-04-03 15:34:54+00:00,,2025-04,14,POSITIVE,['GENERAL'],15
+5,2025-03-31 15:35:09+00:00,,2025-03,14,POSITIVE,['GENERAL'],15
+5,2025-04-02 12:42:59+00:00,,2025-04,14,POSITIVE,['GENERAL'],12
+5,2025-03-30 12:11:56+00:00,,2025-03,13,POSITIVE,['GENERAL'],12
+5,2025-04-02 10:33:01+00:00,,2025-04,14,POSITIVE,['GENERAL'],10
+5,2025-04-02 10:32:41+00:00,,2025-04,14,POSITIVE,['GENERAL'],10
+5,2025-04-02 08:49:19+00:00,,2025-04,14,POSITIVE,['GENERAL'],8
+5,2025-04-02 08:47:43+00:00,,2025-04,14,POSITIVE,['GENERAL'],8
+5,2025-03-30 06:46:16+00:00,,2025-03,13,POSITIVE,['GENERAL'],6
+5,2025-03-30 06:37:11+00:00,,2025-03,13,POSITIVE,['GENERAL'],6
+5,2025-03-31 14:32:53+00:00,,2025-03,14,POSITIVE,['GENERAL'],14
+5,2025-03-31 13:48:32+00:00,,2025-03,14,POSITIVE,['GENERAL'],13
+4,2025-03-31 10:26:25+00:00,,2025-03,14,POSITIVE,['GENERAL'],10
+5,2025-03-31 02:54:49+00:00,,2025-03,14,POSITIVE,['GENERAL'],2
+5,2025-03-30 06:57:57+00:00,,2025-03,13,POSITIVE,['GENERAL'],6
+5,2025-03-29 15:12:34+00:00,,2025-03,13,POSITIVE,['GENERAL'],15
+5,2025-03-20 17:08:24+00:00,,2025-03,12,POSITIVE,['GENERAL'],17
+5,2025-03-19 07:47:10+00:00,,2025-03,12,POSITIVE,['GENERAL'],7
+5,2025-02-27 09:06:46+00:00,,2025-02,9,POSITIVE,['GENERAL'],9
+5,2025-02-27 09:07:30+00:00,,2025-02,9,POSITIVE,['GENERAL'],9
+5,2025-02-15 15:58:04+00:00,,2025-02,7,POSITIVE,['GENERAL'],15
+5,2025-02-04 09:50:57+00:00,,2025-02,6,POSITIVE,['GENERAL'],9
+4,2025-01-30 13:20:45+00:00,,2025-01,5,POSITIVE,['GENERAL'],13
+5,2025-11-26 09:02:18+00:00,,2025-11,48,POSITIVE,['GENERAL'],9
+5,2025-11-26 08:49:37+00:00,,2025-11,48,POSITIVE,['GENERAL'],8
+5,2025-11-26 07:56:37+00:00,,2025-11,48,POSITIVE,['GENERAL'],7
+5,2025-11-23 11:07:30+00:00,,2025-11,47,POSITIVE,['GENERAL'],11
+5,2025-11-23 09:11:14+00:00,,2025-11,47,POSITIVE,['GENERAL'],9
+5,2025-11-19 14:12:37+00:00,,2025-11,47,POSITIVE,['GENERAL'],14
+3,2025-11-18 10:18:13+00:00,,2025-11,47,NEUTRAL,['GENERAL'],10
+5,2025-11-12 01:18:37+00:00,,2025-11,46,POSITIVE,['GENERAL'],1
+3,2025-11-09 09:30:49+00:00,,2025-11,45,NEUTRAL,['GENERAL'],9
+5,2025-11-04 09:13:31+00:00,,2025-11,45,POSITIVE,['GENERAL'],9
+5,2025-10-30 02:40:51+00:00,,2025-10,44,POSITIVE,['GENERAL'],2
+4,2025-10-26 12:46:32+00:00,,2025-10,43,POSITIVE,['GENERAL'],12

@@ -1,0 +1,52 @@
+McDonald's Madurai - Customer Review Analysis Report
+================================================================================
+
+BASIC STATISTICS:
+----------------------------------------
+Total Reviews: 970
+Average Rating: 4.52
+Date Range: 2025-01-24 to 2025-11-30
+
+RATING DISTRIBUTION:
+----------------------------------------
+        Count  Percentage
+rating                   
+1          73         7.5
+2          16         1.6
+3          34         3.5
+4          61         6.3
+5         786        81.0
+
+TOP STAFF MENTIONS:
+----------------------------------------
+Durga: 220 mentions
+Sowmiya: 78 mentions
+Akalya: 54 mentions
+Prince: 19 mentions
+Eswari: 17 mentions
+Chandru: 11 mentions
+Sowmya: 8 mentions
+Venkatesh: 8 mentions
+Pradeep: 7 mentions
+Ramar: 7 mentions
+
+TOP FOOD ISSUES:
+----------------------------------------
+Burger Issue: 46 mentions
+Taste Issue: 45 mentions
+Chicken Issue: 35 mentions
+Quality Issue: 17 mentions
+Portion Issue: 10 mentions
+Cold Food: 8 mentions
+Sauce Issue: 5 mentions
+
+TOP SERVICE ISSUES:
+----------------------------------------
+Ac Issue: 71 mentions
+Wait Time: 32 mentions
+Parking: 20 mentions
+Crowd Management: 19 mentions
+Cleanliness: 12 mentions
+Kiosk Issue: 10 mentions
+Staff Attitude: 6 mentions
+Order Mistake: 3 mentions
